@@ -1,0 +1,16 @@
+{
+  "upstream": "https://github.com/SWE-agent/mini-swe-agent",
+  "upstream_package_version": "2.4.6",
+  "executed_commit": "c769a6481a5ccfab27289e21dbe0728c0dd4ad1f",
+  "executed_source_files_byte_identical": 18,
+  "publication_history": "New curated snapshot; upstream MIT license and attribution preserved",
+  "runtime_overlays": "Recovered from the verified final reproduction archive",
+  "publication_changes": [
+    "README and documentation replaced with project-specific, final results",
+    "API address, local credential file, and machine paths removed from config examples",
+    "Optional evidence dependencies declared",
+    "Private evaluator inputs, full trajectories, VM disks and binary archives excluded",
+    "Portable setup and offline repository verification added"
+  ],
+  "experimental_results_modified": false
+}

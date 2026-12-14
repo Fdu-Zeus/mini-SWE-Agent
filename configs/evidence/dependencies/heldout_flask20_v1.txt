@@ -1,0 +1,7 @@
+# Public Flask 2.0 compatibility environment, shared across all methods for a task.
+Flask==2.0.3
+Jinja2==3.0.3
+MarkupSafe==2.1.3
+Werkzeug==2.0.3
+itsdangerous==2.0.1
+click==8.0.4

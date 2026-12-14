@@ -1,0 +1,17 @@
+{
+  "raw_archives_not_in_git": true,
+  "archives": [
+    {
+      "name": "frozen_plan_final_20261114T075322Z.tar.gz",
+      "bytes": 352314342,
+      "sha256": "25e5b0e14a7ddd2b7176fbade5e5841b34d9545f0ab9c154417e189e17cbda97",
+      "contents": "Frozen raw attempts, private evaluator data, configs and code"
+    },
+    {
+      "name": "reproduction_assets_final_20261114.tar.gz",
+      "bytes": 1405409977,
+      "sha256": "b36d09b035afc23ce3467318f1d5ead0b19ca33399978cb3ad994da6088d5263",
+      "contents": "Offline runtime/source/Tokenizer/repository assets; local complete copy"
+    }
+  ]
+}

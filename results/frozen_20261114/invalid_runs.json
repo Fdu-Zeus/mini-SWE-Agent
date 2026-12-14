@@ -1,0 +1,77 @@
+[
+  {
+    "cohort": "development",
+    "job": "pyvista__pyvista-4315/evidence_v0/main",
+    "status": "Invalid",
+    "attempts": [
+      {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "uncertain_reserved_tokens": 6789,
+        "http_requests": 1,
+        "error_type": "RuntimeError",
+        "error": "Invalid actor exit: Timeout"
+      },
+      {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "uncertain_reserved_tokens": 6789,
+        "http_requests": 1,
+        "error_type": "RuntimeError",
+        "error": "Invalid actor exit: Timeout"
+      }
+    ]
+  },
+  {
+    "cohort": "development",
+    "job": "pylint-dev__astroid-1866/truncate/main",
+    "status": "Invalid",
+    "attempts": [
+      {
+        "input_tokens": 15182,
+        "output_tokens": 560,
+        "total_tokens": 15742,
+        "uncertain_reserved_tokens": 9156,
+        "http_requests": 10,
+        "error_type": "RuntimeError",
+        "error": "Invalid actor exit: InternalServerError"
+      },
+      {
+        "input_tokens": 2281,
+        "output_tokens": 217,
+        "total_tokens": 2498,
+        "uncertain_reserved_tokens": 7608,
+        "http_requests": 4,
+        "error_type": "RuntimeError",
+        "error": "Invalid actor exit: InternalServerError"
+      }
+    ]
+  },
+  {
+    "cohort": "development",
+    "job": "sqlfluff__sqlfluff-1763/fit_first_plus_ledger/main",
+    "status": "Invalid",
+    "attempts": [
+      {
+        "input_tokens": 58052,
+        "output_tokens": 1557,
+        "total_tokens": 59609,
+        "uncertain_reserved_tokens": 11069,
+        "http_requests": 13,
+        "error_type": "RuntimeError",
+        "error": "Invalid actor exit: Timeout"
+      },
+      {
+        "input_tokens": 2243,
+        "output_tokens": 47,
+        "total_tokens": 2290,
+        "uncertain_reserved_tokens": 4561,
+        "http_requests": 2,
+        "error_type": "RuntimeError",
+        "error": "Invalid actor exit: Timeout"
+      }
+    ]
+  }
+]

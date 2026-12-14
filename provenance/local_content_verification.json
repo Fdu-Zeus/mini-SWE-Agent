@@ -1,0 +1,23 @@
+{
+  "phase": "LOCAL_ARCHIVE_CONTENT_AND_RAW_RECORDS_VERIFIED",
+  "at_utc": "2026-11-14T08:01:07.578450+00:00",
+  "archive_sha256": "25e5b0e14a7ddd2b7176fbade5e5841b34d9545f0ab9c154417e189e17cbda97",
+  "archive_bytes": 352314342,
+  "planned_groups": 238,
+  "valid_groups": 235,
+  "successful_repairs": 67,
+  "valid_failed_repairs": 168,
+  "historical_model_invalid": 3,
+  "verified_raw_files": 470,
+  "verified_valid_response_records": 4347,
+  "verified_valid_actual_tokens": 22259508,
+  "public_task_rows": 32,
+  "private_evaluator_rows": 32,
+  "source_and_config_hashes_verified": true,
+  "fresh_model_calls": 0,
+  "cohort_counts": {
+    "development": 187,
+    "heldout": 48
+  },
+  "project_secret_paths_present": false
+}

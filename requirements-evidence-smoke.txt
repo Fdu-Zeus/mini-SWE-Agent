@@ -1,0 +1,6 @@
+# Historical local smoke-model profile; not used by the frozen GLM API experiments.
+# Optional: use a separate environment with a compatible PyTorch installation.
+transformers==4.51.3
+tokenizers==0.21.4
+huggingface-hub==0.36.2
+safetensors==0.4.5

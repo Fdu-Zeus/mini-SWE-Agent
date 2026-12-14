@@ -1,0 +1,2319 @@
+{
+  "verification_status": "ANALYZED",
+  "created_at_utc": "2026-11-14T07:53:37.802333+00:00",
+  "frozen_planned_groups": 238,
+  "terminal_groups": 238,
+  "valid_groups": 235,
+  "invalid_groups": [
+    {
+      "cohort": "development",
+      "job": "pyvista__pyvista-4315/evidence_v0/main",
+      "status": "Invalid",
+      "attempts": [
+        {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "total_tokens": 0,
+          "uncertain_reserved_tokens": 6789,
+          "http_requests": 1,
+          "error_type": "RuntimeError",
+          "error": "Invalid actor exit: Timeout"
+        },
+        {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "total_tokens": 0,
+          "uncertain_reserved_tokens": 6789,
+          "http_requests": 1,
+          "error_type": "RuntimeError",
+          "error": "Invalid actor exit: Timeout"
+        }
+      ]
+    },
+    {
+      "cohort": "development",
+      "job": "pylint-dev__astroid-1866/truncate/main",
+      "status": "Invalid",
+      "attempts": [
+        {
+          "input_tokens": 15182,
+          "output_tokens": 560,
+          "total_tokens": 15742,
+          "uncertain_reserved_tokens": 9156,
+          "http_requests": 10,
+          "error_type": "RuntimeError",
+          "error": "Invalid actor exit: InternalServerError"
+        },
+        {
+          "input_tokens": 2281,
+          "output_tokens": 217,
+          "total_tokens": 2498,
+          "uncertain_reserved_tokens": 7608,
+          "http_requests": 4,
+          "error_type": "RuntimeError",
+          "error": "Invalid actor exit: InternalServerError"
+        }
+      ]
+    },
+    {
+      "cohort": "development",
+      "job": "sqlfluff__sqlfluff-1763/fit_first_plus_ledger/main",
+      "status": "Invalid",
+      "attempts": [
+        {
+          "input_tokens": 58052,
+          "output_tokens": 1557,
+          "total_tokens": 59609,
+          "uncertain_reserved_tokens": 11069,
+          "http_requests": 13,
+          "error_type": "RuntimeError",
+          "error": "Invalid actor exit: Timeout"
+        },
+        {
+          "input_tokens": 2243,
+          "output_tokens": 47,
+          "total_tokens": 2290,
+          "uncertain_reserved_tokens": 4561,
+          "http_requests": 2,
+          "error_type": "RuntimeError",
+          "error": "Invalid actor exit: Timeout"
+        }
+      ]
+    }
+  ],
+  "all_238_groups_valid": false,
+  "fresh_model_calls_for_analysis": 0,
+  "source_commit": "c769a6481a5ccfab27289e21dbe0728c0dd4ad1f",
+  "source_and_config_indexes_verified": true,
+  "raw_valid_final_attempts_and_evaluations_verified": 235,
+  "tables": {
+    "development/main": {
+      "evidence_v0": {
+        "n": 19,
+        "resolved": 0,
+        "submitted": 2,
+        "valid_patch": 0,
+        "input_tokens": 2992883,
+        "output_tokens": 49859,
+        "total_tokens": 3042742,
+        "http_requests": 557,
+        "window_abort": 0,
+        "cumulative_abort": 1,
+        "overflow_requests": 0,
+        "api_errors": 0,
+        "repeated_operations": 76,
+        "success_rate": 0.0,
+        "mean_tokens": 160144.31578947368,
+        "wilson95_descriptive": [
+          0.0,
+          0.16817922405260854
+        ],
+        "tokens_per_success_including_failures": null,
+        "exit_counts": {
+          "LimitsExceeded": 16,
+          "Submitted": 2,
+          "ContextBudgetError": 1
+        }
+      },
+      "evidence_v1": {
+        "n": 20,
+        "resolved": 11,
+        "submitted": 15,
+        "valid_patch": 14,
+        "input_tokens": 1841813,
+        "output_tokens": 51757,
+        "total_tokens": 1893570,
+        "http_requests": 332,
+        "window_abort": 0,
+        "cumulative_abort": 5,
+        "overflow_requests": 40,
+        "api_errors": 0,
+        "repeated_operations": 4,
+        "success_rate": 0.55,
+        "mean_tokens": 94678.5,
+        "wilson95_descriptive": [
+          0.3420853424503473,
+          0.7418021417443715
+        ],
+        "tokens_per_success_including_failures": 172142.72727272726,
+        "exit_counts": {
+          "Submitted": 15,
+          "ContextBudgetError": 5
+        }
+      },
+      "fit_first_only": {
+        "n": 20,
+        "resolved": 8,
+        "submitted": 14,
+        "valid_patch": 11,
+        "input_tokens": 1733550,
+        "output_tokens": 57111,
+        "total_tokens": 1790661,
+        "http_requests": 347,
+        "window_abort": 0,
+        "cumulative_abort": 4,
+        "overflow_requests": 18,
+        "api_errors": 0,
+        "repeated_operations": 32,
+        "success_rate": 0.4,
+        "mean_tokens": 89533.05,
+        "wilson95_descriptive": [
+          0.2188065323728209,
+          0.6134184992377415
+        ],
+        "tokens_per_success_including_failures": 223832.625,
+        "exit_counts": {
+          "Submitted": 14,
+          "ContextBudgetError": 4,
+          "LimitsExceeded": 2
+        }
+      },
+      "fit_first_plus_ledger": {
+        "n": 19,
+        "resolved": 7,
+        "submitted": 13,
+        "valid_patch": 11,
+        "input_tokens": 1582161,
+        "output_tokens": 45791,
+        "total_tokens": 1627952,
+        "http_requests": 285,
+        "window_abort": 0,
+        "cumulative_abort": 5,
+        "overflow_requests": 18,
+        "api_errors": 0,
+        "repeated_operations": 6,
+        "success_rate": 0.3684210526315789,
+        "mean_tokens": 85681.68421052632,
+        "wilson95_descriptive": [
+          0.1914951274513543,
+          0.5896046683519636
+        ],
+        "tokens_per_success_including_failures": 232564.57142857142,
+        "exit_counts": {
+          "Submitted": 13,
+          "LimitsExceeded": 1,
+          "ContextBudgetError": 5
+        }
+      },
+      "original": {
+        "n": 20,
+        "resolved": 8,
+        "submitted": 13,
+        "valid_patch": 11,
+        "input_tokens": 1294220,
+        "output_tokens": 37860,
+        "total_tokens": 1332080,
+        "http_requests": 291,
+        "window_abort": 4,
+        "cumulative_abort": 1,
+        "overflow_requests": 0,
+        "api_errors": 0,
+        "repeated_operations": 11,
+        "success_rate": 0.4,
+        "mean_tokens": 66604.0,
+        "wilson95_descriptive": [
+          0.2188065323728209,
+          0.6134184992377415
+        ],
+        "tokens_per_success_including_failures": 166510.0,
+        "exit_counts": {
+          "Submitted": 13,
+          "ContextBudgetError": 5,
+          "LimitsExceeded": 2
+        }
+      },
+      "truncate": {
+        "n": 19,
+        "resolved": 8,
+        "submitted": 15,
+        "valid_patch": 14,
+        "input_tokens": 1214335,
+        "output_tokens": 44521,
+        "total_tokens": 1258856,
+        "http_requests": 286,
+        "window_abort": 0,
+        "cumulative_abort": 2,
+        "overflow_requests": 0,
+        "api_errors": 0,
+        "repeated_operations": 2,
+        "success_rate": 0.42105263157894735,
+        "mean_tokens": 66255.57894736843,
+        "wilson95_descriptive": [
+          0.23141891282454646,
+          0.6372409646574444
+        ],
+        "tokens_per_success_including_failures": 157357.0,
+        "exit_counts": {
+          "Submitted": 15,
+          "ContextBudgetError": 2,
+          "RepeatedFormatError": 1,
+          "LimitsExceeded": 1
+        }
+      },
+      "without_coverage": {
+        "n": 10,
+        "resolved": 3,
+        "submitted": 6,
+        "valid_patch": 6,
+        "input_tokens": 911242,
+        "output_tokens": 27009,
+        "total_tokens": 938251,
+        "http_requests": 155,
+        "window_abort": 0,
+        "cumulative_abort": 4,
+        "overflow_requests": 19,
+        "api_errors": 0,
+        "repeated_operations": 2,
+        "success_rate": 0.3,
+        "mean_tokens": 93825.1,
+        "wilson95_descriptive": [
+          0.10779126740630399,
+          0.6032218525388472
+        ],
+        "tokens_per_success_including_failures": 312750.3333333333,
+        "exit_counts": {
+          "Submitted": 6,
+          "ContextBudgetError": 4
+        }
+      },
+      "without_recovery": {
+        "n": 10,
+        "resolved": 3,
+        "submitted": 6,
+        "valid_patch": 5,
+        "input_tokens": 1083862,
+        "output_tokens": 24792,
+        "total_tokens": 1108654,
+        "http_requests": 170,
+        "window_abort": 0,
+        "cumulative_abort": 4,
+        "overflow_requests": 17,
+        "api_errors": 0,
+        "repeated_operations": 10,
+        "success_rate": 0.3,
+        "mean_tokens": 110865.4,
+        "wilson95_descriptive": [
+          0.10779126740630399,
+          0.6032218525388472
+        ],
+        "tokens_per_success_including_failures": 369551.3333333333,
+        "exit_counts": {
+          "ContextBudgetError": 4,
+          "Submitted": 6
+        }
+      },
+      "without_state": {
+        "n": 10,
+        "resolved": 4,
+        "submitted": 7,
+        "valid_patch": 6,
+        "input_tokens": 915933,
+        "output_tokens": 31917,
+        "total_tokens": 947850,
+        "http_requests": 152,
+        "window_abort": 0,
+        "cumulative_abort": 3,
+        "overflow_requests": 9,
+        "api_errors": 0,
+        "repeated_operations": 0,
+        "success_rate": 0.4,
+        "mean_tokens": 94785.0,
+        "wilson95_descriptive": [
+          0.1681803297062402,
+          0.6873262302663353
+        ],
+        "tokens_per_success_including_failures": 236962.5,
+        "exit_counts": {
+          "Submitted": 7,
+          "ContextBudgetError": 3
+        }
+      }
+    },
+    "development/pressure": {
+      "evidence_v0": {
+        "n": 10,
+        "resolved": 0,
+        "submitted": 1,
+        "valid_patch": 1,
+        "input_tokens": 945842,
+        "output_tokens": 26967,
+        "total_tokens": 972809,
+        "http_requests": 286,
+        "window_abort": 0,
+        "cumulative_abort": 0,
+        "overflow_requests": 0,
+        "api_errors": 0,
+        "repeated_operations": 45,
+        "success_rate": 0.0,
+        "mean_tokens": 97280.9,
+        "wilson95_descriptive": [
+          2.7755575615628914e-17,
+          0.27753279986287815
+        ],
+        "tokens_per_success_including_failures": null,
+        "exit_counts": {
+          "Submitted": 1,
+          "LimitsExceeded": 9
+        }
+      },
+      "evidence_v1": {
+        "n": 10,
+        "resolved": 3,
+        "submitted": 4,
+        "valid_patch": 3,
+        "input_tokens": 1070430,
+        "output_tokens": 32226,
+        "total_tokens": 1102656,
+        "http_requests": 256,
+        "window_abort": 0,
+        "cumulative_abort": 0,
+        "overflow_requests": 182,
+        "api_errors": 0,
+        "repeated_operations": 11,
+        "success_rate": 0.3,
+        "mean_tokens": 110265.6,
+        "wilson95_descriptive": [
+          0.10779126740630399,
+          0.6032218525388472
+        ],
+        "tokens_per_success_including_failures": 367552.0,
+        "exit_counts": {
+          "Submitted": 4,
+          "LimitsExceeded": 6
+        }
+      },
+      "original": {
+        "n": 10,
+        "resolved": 1,
+        "submitted": 2,
+        "valid_patch": 2,
+        "input_tokens": 287805,
+        "output_tokens": 13150,
+        "total_tokens": 300955,
+        "http_requests": 109,
+        "window_abort": 8,
+        "cumulative_abort": 0,
+        "overflow_requests": 0,
+        "api_errors": 0,
+        "repeated_operations": 0,
+        "success_rate": 0.1,
+        "mean_tokens": 30095.5,
+        "wilson95_descriptive": [
+          0.017876213095073618,
+          0.40415002679522893
+        ],
+        "tokens_per_success_including_failures": 300955.0,
+        "exit_counts": {
+          "ContextBudgetError": 8,
+          "Submitted": 2
+        }
+      },
+      "truncate": {
+        "n": 10,
+        "resolved": 3,
+        "submitted": 8,
+        "valid_patch": 6,
+        "input_tokens": 540244,
+        "output_tokens": 20171,
+        "total_tokens": 560415,
+        "http_requests": 163,
+        "window_abort": 0,
+        "cumulative_abort": 0,
+        "overflow_requests": 0,
+        "api_errors": 0,
+        "repeated_operations": 1,
+        "success_rate": 0.3,
+        "mean_tokens": 56041.5,
+        "wilson95_descriptive": [
+          0.10779126740630399,
+          0.6032218525388472
+        ],
+        "tokens_per_success_including_failures": 186805.0,
+        "exit_counts": {
+          "Submitted": 8,
+          "LimitsExceeded": 2
+        }
+      }
+    },
+    "heldout/main": {
+      "evidence_v0": {
+        "n": 12,
+        "resolved": 1,
+        "submitted": 3,
+        "valid_patch": 2,
+        "input_tokens": 1741234,
+        "output_tokens": 47924,
+        "total_tokens": 1789158,
+        "http_requests": 320,
+        "window_abort": 0,
+        "cumulative_abort": 0,
+        "overflow_requests": 0,
+        "api_errors": 0,
+        "repeated_operations": 25,
+        "success_rate": 0.08333333333333333,
+        "mean_tokens": 149096.5,
+        "wilson95_descriptive": [
+          0.014865094404917678,
+          0.35387991114110795
+        ],
+        "tokens_per_success_including_failures": 1789158.0,
+        "exit_counts": {
+          "LimitsExceeded": 9,
+          "Submitted": 3
+        }
+      },
+      "evidence_v1": {
+        "n": 12,
+        "resolved": 2,
+        "submitted": 7,
+        "valid_patch": 6,
+        "input_tokens": 1272568,
+        "output_tokens": 40150,
+        "total_tokens": 1312718,
+        "http_requests": 213,
+        "window_abort": 0,
+        "cumulative_abort": 4,
+        "overflow_requests": 25,
+        "api_errors": 0,
+        "repeated_operations": 11,
+        "success_rate": 0.16666666666666666,
+        "mean_tokens": 109393.16666666667,
+        "wilson95_descriptive": [
+          0.04696514218385531,
+          0.4480308622529653
+        ],
+        "tokens_per_success_including_failures": 656359.0,
+        "exit_counts": {
+          "Submitted": 7,
+          "ContextBudgetError": 4,
+          "LimitsExceeded": 1
+        }
+      },
+      "original": {
+        "n": 12,
+        "resolved": 2,
+        "submitted": 7,
+        "valid_patch": 6,
+        "input_tokens": 1054427,
+        "output_tokens": 40831,
+        "total_tokens": 1095258,
+        "http_requests": 207,
+        "window_abort": 2,
+        "cumulative_abort": 2,
+        "overflow_requests": 0,
+        "api_errors": 0,
+        "repeated_operations": 1,
+        "success_rate": 0.16666666666666666,
+        "mean_tokens": 91271.5,
+        "wilson95_descriptive": [
+          0.04696514218385531,
+          0.4480308622529653
+        ],
+        "tokens_per_success_including_failures": 547629.0,
+        "exit_counts": {
+          "ContextBudgetError": 4,
+          "Submitted": 7,
+          "LimitsExceeded": 1
+        }
+      },
+      "truncate": {
+        "n": 12,
+        "resolved": 3,
+        "submitted": 10,
+        "valid_patch": 8,
+        "input_tokens": 1143903,
+        "output_tokens": 41020,
+        "total_tokens": 1184923,
+        "http_requests": 218,
+        "window_abort": 0,
+        "cumulative_abort": 2,
+        "overflow_requests": 0,
+        "api_errors": 0,
+        "repeated_operations": 0,
+        "success_rate": 0.25,
+        "mean_tokens": 98743.58333333333,
+        "wilson95_descriptive": [
+          0.08894166839405718,
+          0.5323053349335582
+        ],
+        "tokens_per_success_including_failures": 394974.3333333333,
+        "exit_counts": {
+          "Submitted": 10,
+          "ContextBudgetError": 2
+        }
+      }
+    }
+  },
+  "paired_contrasts": {
+    "development/main": {
+      "original__vs__evidence_v1": {
+        "n": 20,
+        "left_method": "original",
+        "right_method": "evidence_v1",
+        "left": {
+          "n": 20,
+          "resolved": 8,
+          "submitted": 13,
+          "valid_patch": 11,
+          "input_tokens": 1294220,
+          "output_tokens": 37860,
+          "total_tokens": 1332080,
+          "http_requests": 291,
+          "window_abort": 4,
+          "cumulative_abort": 1,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 11,
+          "success_rate": 0.4,
+          "mean_tokens": 66604.0,
+          "wilson95_descriptive": [
+            0.2188065323728209,
+            0.6134184992377415
+          ],
+          "tokens_per_success_including_failures": 166510.0,
+          "exit_counts": {
+            "Submitted": 13,
+            "LimitsExceeded": 2,
+            "ContextBudgetError": 5
+          }
+        },
+        "right": {
+          "n": 20,
+          "resolved": 11,
+          "submitted": 15,
+          "valid_patch": 14,
+          "input_tokens": 1841813,
+          "output_tokens": 51757,
+          "total_tokens": 1893570,
+          "http_requests": 332,
+          "window_abort": 0,
+          "cumulative_abort": 5,
+          "overflow_requests": 40,
+          "api_errors": 0,
+          "repeated_operations": 4,
+          "success_rate": 0.55,
+          "mean_tokens": 94678.5,
+          "wilson95_descriptive": [
+            0.3420853424503473,
+            0.7418021417443715
+          ],
+          "tokens_per_success_including_failures": 172142.72727272726,
+          "exit_counts": {
+            "Submitted": 15,
+            "ContextBudgetError": 5
+          }
+        },
+        "right_only_successes": [
+          "pvlib__pvlib-python-1154",
+          "pydicom__pydicom-1256",
+          "pylint-dev__astroid-1268"
+        ],
+        "left_only_successes": [],
+        "rate_difference": 0.15000000000000002,
+        "token_change_fraction": 0.4215137228995256,
+        "exact_two_sided_mcnemar_p_exploratory": 0.25,
+        "paired_task_percentile_bootstrap95_exploratory": [
+          0.0,
+          0.3
+        ],
+        "bootstrap_seed_and_resamples": [
+          20261114,
+          10000
+        ],
+        "provider_fingerprint_difference_tasks": [],
+        "v1_overflow_branch_used_on_right_only_successes": {
+          "pvlib__pvlib-python-1154": 0,
+          "pydicom__pydicom-1256": 11,
+          "pylint-dev__astroid-1268": 0
+        },
+        "warning": "Selected small cohorts, one stochastic run, repeated interim inspection; p-values and small-sample or degenerate bootstrap intervals do not establish causal or stable superiority.",
+        "holm_adjusted_exploratory_p": 1.0,
+        "contrast_family_size": 6
+      },
+      "truncate__vs__evidence_v1": {
+        "n": 19,
+        "left_method": "truncate",
+        "right_method": "evidence_v1",
+        "left": {
+          "n": 19,
+          "resolved": 8,
+          "submitted": 15,
+          "valid_patch": 14,
+          "input_tokens": 1214335,
+          "output_tokens": 44521,
+          "total_tokens": 1258856,
+          "http_requests": 286,
+          "window_abort": 0,
+          "cumulative_abort": 2,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 2,
+          "success_rate": 0.42105263157894735,
+          "mean_tokens": 66255.57894736843,
+          "wilson95_descriptive": [
+            0.23141891282454646,
+            0.6372409646574444
+          ],
+          "tokens_per_success_including_failures": 157357.0,
+          "exit_counts": {
+            "Submitted": 15,
+            "ContextBudgetError": 2,
+            "LimitsExceeded": 1,
+            "RepeatedFormatError": 1
+          }
+        },
+        "right": {
+          "n": 19,
+          "resolved": 10,
+          "submitted": 14,
+          "valid_patch": 13,
+          "input_tokens": 1800167,
+          "output_tokens": 50808,
+          "total_tokens": 1850975,
+          "http_requests": 319,
+          "window_abort": 0,
+          "cumulative_abort": 5,
+          "overflow_requests": 40,
+          "api_errors": 0,
+          "repeated_operations": 4,
+          "success_rate": 0.5263157894736842,
+          "mean_tokens": 97419.73684210527,
+          "wilson95_descriptive": [
+            0.3170780924511365,
+            0.7267019483881998
+          ],
+          "tokens_per_success_including_failures": 185097.5,
+          "exit_counts": {
+            "Submitted": 14,
+            "ContextBudgetError": 5
+          }
+        },
+        "right_only_successes": [
+          "pvlib__pvlib-python-1707",
+          "pylint-dev__astroid-1268",
+          "sqlfluff__sqlfluff-2419"
+        ],
+        "left_only_successes": [
+          "pydicom__pydicom-1413"
+        ],
+        "rate_difference": 0.10526315789473684,
+        "token_change_fraction": 0.47036277382003977,
+        "exact_two_sided_mcnemar_p_exploratory": 0.625,
+        "paired_task_percentile_bootstrap95_exploratory": [
+          -0.10526315789473684,
+          0.3157894736842105
+        ],
+        "bootstrap_seed_and_resamples": [
+          20261114,
+          10000
+        ],
+        "provider_fingerprint_difference_tasks": [],
+        "v1_overflow_branch_used_on_right_only_successes": {
+          "pvlib__pvlib-python-1707": 0,
+          "pylint-dev__astroid-1268": 0,
+          "sqlfluff__sqlfluff-2419": 0
+        },
+        "warning": "Selected small cohorts, one stochastic run, repeated interim inspection; p-values and small-sample or degenerate bootstrap intervals do not establish causal or stable superiority.",
+        "holm_adjusted_exploratory_p": 1.0,
+        "contrast_family_size": 6
+      },
+      "evidence_v0__vs__evidence_v1": {
+        "n": 19,
+        "left_method": "evidence_v0",
+        "right_method": "evidence_v1",
+        "left": {
+          "n": 19,
+          "resolved": 0,
+          "submitted": 2,
+          "valid_patch": 0,
+          "input_tokens": 2992883,
+          "output_tokens": 49859,
+          "total_tokens": 3042742,
+          "http_requests": 557,
+          "window_abort": 0,
+          "cumulative_abort": 1,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 76,
+          "success_rate": 0.0,
+          "mean_tokens": 160144.31578947368,
+          "wilson95_descriptive": [
+            0.0,
+            0.16817922405260854
+          ],
+          "tokens_per_success_including_failures": null,
+          "exit_counts": {
+            "LimitsExceeded": 16,
+            "Submitted": 2,
+            "ContextBudgetError": 1
+          }
+        },
+        "right": {
+          "n": 19,
+          "resolved": 10,
+          "submitted": 14,
+          "valid_patch": 13,
+          "input_tokens": 1820123,
+          "output_tokens": 50701,
+          "total_tokens": 1870824,
+          "http_requests": 325,
+          "window_abort": 0,
+          "cumulative_abort": 5,
+          "overflow_requests": 40,
+          "api_errors": 0,
+          "repeated_operations": 4,
+          "success_rate": 0.5263157894736842,
+          "mean_tokens": 98464.42105263157,
+          "wilson95_descriptive": [
+            0.3170780924511365,
+            0.7267019483881998
+          ],
+          "tokens_per_success_including_failures": 187082.4,
+          "exit_counts": {
+            "Submitted": 14,
+            "ContextBudgetError": 5
+          }
+        },
+        "right_only_successes": [
+          "pvlib__pvlib-python-1072",
+          "pvlib__pvlib-python-1154",
+          "pvlib__pvlib-python-1606",
+          "pvlib__pvlib-python-1707",
+          "pvlib__pvlib-python-1854",
+          "pydicom__pydicom-1256",
+          "pydicom__pydicom-1694",
+          "pylint-dev__astroid-1268",
+          "pylint-dev__astroid-1866",
+          "sqlfluff__sqlfluff-2419"
+        ],
+        "left_only_successes": [],
+        "rate_difference": 0.5263157894736842,
+        "token_change_fraction": -0.3851519451862826,
+        "exact_two_sided_mcnemar_p_exploratory": 0.001953125,
+        "paired_task_percentile_bootstrap95_exploratory": [
+          0.3157894736842105,
+          0.7368421052631579
+        ],
+        "bootstrap_seed_and_resamples": [
+          20261114,
+          10000
+        ],
+        "provider_fingerprint_difference_tasks": [],
+        "v1_overflow_branch_used_on_right_only_successes": {
+          "pvlib__pvlib-python-1072": 0,
+          "pvlib__pvlib-python-1154": 0,
+          "pvlib__pvlib-python-1606": 0,
+          "pvlib__pvlib-python-1707": 0,
+          "pvlib__pvlib-python-1854": 0,
+          "pydicom__pydicom-1256": 11,
+          "pydicom__pydicom-1694": 0,
+          "pylint-dev__astroid-1268": 0,
+          "pylint-dev__astroid-1866": 0,
+          "sqlfluff__sqlfluff-2419": 0
+        },
+        "warning": "Selected small cohorts, one stochastic run, repeated interim inspection; p-values and small-sample or degenerate bootstrap intervals do not establish causal or stable superiority.",
+        "holm_adjusted_exploratory_p": 0.01171875,
+        "contrast_family_size": 6
+      },
+      "fit_first_only__vs__evidence_v1": {
+        "n": 20,
+        "left_method": "fit_first_only",
+        "right_method": "evidence_v1",
+        "left": {
+          "n": 20,
+          "resolved": 8,
+          "submitted": 14,
+          "valid_patch": 11,
+          "input_tokens": 1733550,
+          "output_tokens": 57111,
+          "total_tokens": 1790661,
+          "http_requests": 347,
+          "window_abort": 0,
+          "cumulative_abort": 4,
+          "overflow_requests": 18,
+          "api_errors": 0,
+          "repeated_operations": 32,
+          "success_rate": 0.4,
+          "mean_tokens": 89533.05,
+          "wilson95_descriptive": [
+            0.2188065323728209,
+            0.6134184992377415
+          ],
+          "tokens_per_success_including_failures": 223832.625,
+          "exit_counts": {
+            "Submitted": 14,
+            "LimitsExceeded": 2,
+            "ContextBudgetError": 4
+          }
+        },
+        "right": {
+          "n": 20,
+          "resolved": 11,
+          "submitted": 15,
+          "valid_patch": 14,
+          "input_tokens": 1841813,
+          "output_tokens": 51757,
+          "total_tokens": 1893570,
+          "http_requests": 332,
+          "window_abort": 0,
+          "cumulative_abort": 5,
+          "overflow_requests": 40,
+          "api_errors": 0,
+          "repeated_operations": 4,
+          "success_rate": 0.55,
+          "mean_tokens": 94678.5,
+          "wilson95_descriptive": [
+            0.3420853424503473,
+            0.7418021417443715
+          ],
+          "tokens_per_success_including_failures": 172142.72727272726,
+          "exit_counts": {
+            "Submitted": 15,
+            "ContextBudgetError": 5
+          }
+        },
+        "right_only_successes": [
+          "pvlib__pvlib-python-1154",
+          "pvlib__pvlib-python-1854",
+          "pylint-dev__astroid-1268",
+          "sqlfluff__sqlfluff-2419"
+        ],
+        "left_only_successes": [
+          "pydicom__pydicom-1413"
+        ],
+        "rate_difference": 0.15000000000000002,
+        "token_change_fraction": 0.057469839349826746,
+        "exact_two_sided_mcnemar_p_exploratory": 0.375,
+        "paired_task_percentile_bootstrap95_exploratory": [
+          -0.05,
+          0.35
+        ],
+        "bootstrap_seed_and_resamples": [
+          20261114,
+          10000
+        ],
+        "provider_fingerprint_difference_tasks": [
+          "pydicom__pydicom-1139",
+          "pylint-dev__astroid-1866"
+        ],
+        "v1_overflow_branch_used_on_right_only_successes": {
+          "pvlib__pvlib-python-1154": 0,
+          "pvlib__pvlib-python-1854": 0,
+          "pylint-dev__astroid-1268": 0,
+          "sqlfluff__sqlfluff-2419": 0
+        },
+        "warning": "Selected small cohorts, one stochastic run, repeated interim inspection; p-values and small-sample or degenerate bootstrap intervals do not establish causal or stable superiority.",
+        "holm_adjusted_exploratory_p": 1.0,
+        "contrast_family_size": 6
+      },
+      "fit_first_plus_ledger__vs__evidence_v1": {
+        "n": 19,
+        "left_method": "fit_first_plus_ledger",
+        "right_method": "evidence_v1",
+        "left": {
+          "n": 19,
+          "resolved": 7,
+          "submitted": 13,
+          "valid_patch": 11,
+          "input_tokens": 1582161,
+          "output_tokens": 45791,
+          "total_tokens": 1627952,
+          "http_requests": 285,
+          "window_abort": 0,
+          "cumulative_abort": 5,
+          "overflow_requests": 18,
+          "api_errors": 0,
+          "repeated_operations": 6,
+          "success_rate": 0.3684210526315789,
+          "mean_tokens": 85681.68421052632,
+          "wilson95_descriptive": [
+            0.1914951274513543,
+            0.5896046683519636
+          ],
+          "tokens_per_success_including_failures": 232564.57142857142,
+          "exit_counts": {
+            "Submitted": 13,
+            "ContextBudgetError": 5,
+            "LimitsExceeded": 1
+          }
+        },
+        "right": {
+          "n": 19,
+          "resolved": 11,
+          "submitted": 15,
+          "valid_patch": 14,
+          "input_tokens": 1655348,
+          "output_tokens": 45400,
+          "total_tokens": 1700748,
+          "http_requests": 307,
+          "window_abort": 0,
+          "cumulative_abort": 4,
+          "overflow_requests": 33,
+          "api_errors": 0,
+          "repeated_operations": 4,
+          "success_rate": 0.5789473684210527,
+          "mean_tokens": 89513.05263157895,
+          "wilson95_descriptive": [
+            0.3627590353425557,
+            0.7685810871754536
+          ],
+          "tokens_per_success_including_failures": 154613.45454545456,
+          "exit_counts": {
+            "Submitted": 15,
+            "ContextBudgetError": 4
+          }
+        },
+        "right_only_successes": [
+          "pvlib__pvlib-python-1154",
+          "pvlib__pvlib-python-1606",
+          "pvlib__pvlib-python-1707",
+          "pylint-dev__astroid-1268"
+        ],
+        "left_only_successes": [],
+        "rate_difference": 0.21052631578947373,
+        "token_change_fraction": 0.04471630613187605,
+        "exact_two_sided_mcnemar_p_exploratory": 0.125,
+        "paired_task_percentile_bootstrap95_exploratory": [
+          0.05263157894736842,
+          0.42105263157894735
+        ],
+        "bootstrap_seed_and_resamples": [
+          20261114,
+          10000
+        ],
+        "provider_fingerprint_difference_tasks": [
+          "pydicom__pydicom-1139",
+          "pylint-dev__astroid-1866"
+        ],
+        "v1_overflow_branch_used_on_right_only_successes": {
+          "pvlib__pvlib-python-1154": 0,
+          "pvlib__pvlib-python-1606": 0,
+          "pvlib__pvlib-python-1707": 0,
+          "pylint-dev__astroid-1268": 0
+        },
+        "warning": "Selected small cohorts, one stochastic run, repeated interim inspection; p-values and small-sample or degenerate bootstrap intervals do not establish causal or stable superiority.",
+        "holm_adjusted_exploratory_p": 0.625,
+        "contrast_family_size": 6
+      },
+      "fit_first_only__vs__fit_first_plus_ledger": {
+        "n": 19,
+        "left_method": "fit_first_only",
+        "right_method": "fit_first_plus_ledger",
+        "left": {
+          "n": 19,
+          "resolved": 8,
+          "submitted": 14,
+          "valid_patch": 11,
+          "input_tokens": 1555285,
+          "output_tokens": 49535,
+          "total_tokens": 1604820,
+          "http_requests": 325,
+          "window_abort": 0,
+          "cumulative_abort": 3,
+          "overflow_requests": 13,
+          "api_errors": 0,
+          "repeated_operations": 32,
+          "success_rate": 0.42105263157894735,
+          "mean_tokens": 84464.21052631579,
+          "wilson95_descriptive": [
+            0.23141891282454646,
+            0.6372409646574444
+          ],
+          "tokens_per_success_including_failures": 200602.5,
+          "exit_counts": {
+            "Submitted": 14,
+            "LimitsExceeded": 2,
+            "ContextBudgetError": 3
+          }
+        },
+        "right": {
+          "n": 19,
+          "resolved": 7,
+          "submitted": 13,
+          "valid_patch": 11,
+          "input_tokens": 1582161,
+          "output_tokens": 45791,
+          "total_tokens": 1627952,
+          "http_requests": 285,
+          "window_abort": 0,
+          "cumulative_abort": 5,
+          "overflow_requests": 18,
+          "api_errors": 0,
+          "repeated_operations": 6,
+          "success_rate": 0.3684210526315789,
+          "mean_tokens": 85681.68421052632,
+          "wilson95_descriptive": [
+            0.1914951274513543,
+            0.5896046683519636
+          ],
+          "tokens_per_success_including_failures": 232564.57142857142,
+          "exit_counts": {
+            "Submitted": 13,
+            "ContextBudgetError": 5,
+            "LimitsExceeded": 1
+          }
+        },
+        "right_only_successes": [
+          "pvlib__pvlib-python-1854",
+          "sqlfluff__sqlfluff-2419"
+        ],
+        "left_only_successes": [
+          "pvlib__pvlib-python-1606",
+          "pvlib__pvlib-python-1707",
+          "pydicom__pydicom-1413"
+        ],
+        "rate_difference": -0.05263157894736842,
+        "token_change_fraction": 0.014414077591256236,
+        "exact_two_sided_mcnemar_p_exploratory": 1.0,
+        "paired_task_percentile_bootstrap95_exploratory": [
+          -0.2631578947368421,
+          0.15789473684210525
+        ],
+        "bootstrap_seed_and_resamples": [
+          20261114,
+          10000
+        ],
+        "provider_fingerprint_difference_tasks": [],
+        "v1_overflow_branch_used_on_right_only_successes": {
+          "pvlib__pvlib-python-1854": 0,
+          "sqlfluff__sqlfluff-2419": 0
+        },
+        "warning": "Selected small cohorts, one stochastic run, repeated interim inspection; p-values and small-sample or degenerate bootstrap intervals do not establish causal or stable superiority.",
+        "holm_adjusted_exploratory_p": 1.0,
+        "contrast_family_size": 6
+      }
+    },
+    "development/pressure": {
+      "original__vs__evidence_v1": {
+        "n": 10,
+        "left_method": "original",
+        "right_method": "evidence_v1",
+        "left": {
+          "n": 10,
+          "resolved": 1,
+          "submitted": 2,
+          "valid_patch": 2,
+          "input_tokens": 287805,
+          "output_tokens": 13150,
+          "total_tokens": 300955,
+          "http_requests": 109,
+          "window_abort": 8,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.1,
+          "mean_tokens": 30095.5,
+          "wilson95_descriptive": [
+            0.017876213095073618,
+            0.40415002679522893
+          ],
+          "tokens_per_success_including_failures": 300955.0,
+          "exit_counts": {
+            "ContextBudgetError": 8,
+            "Submitted": 2
+          }
+        },
+        "right": {
+          "n": 10,
+          "resolved": 3,
+          "submitted": 4,
+          "valid_patch": 3,
+          "input_tokens": 1070430,
+          "output_tokens": 32226,
+          "total_tokens": 1102656,
+          "http_requests": 256,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 182,
+          "api_errors": 0,
+          "repeated_operations": 11,
+          "success_rate": 0.3,
+          "mean_tokens": 110265.6,
+          "wilson95_descriptive": [
+            0.10779126740630399,
+            0.6032218525388472
+          ],
+          "tokens_per_success_including_failures": 367552.0,
+          "exit_counts": {
+            "Submitted": 4,
+            "LimitsExceeded": 6
+          }
+        },
+        "right_only_successes": [
+          "pvlib__pvlib-python-1072",
+          "pvlib__pvlib-python-1707",
+          "pylint-dev__astroid-1268"
+        ],
+        "left_only_successes": [
+          "pvlib__pvlib-python-1154"
+        ],
+        "rate_difference": 0.19999999999999998,
+        "token_change_fraction": 2.663856722765862,
+        "exact_two_sided_mcnemar_p_exploratory": 0.625,
+        "paired_task_percentile_bootstrap95_exploratory": [
+          -0.2,
+          0.6
+        ],
+        "bootstrap_seed_and_resamples": [
+          20261114,
+          10000
+        ],
+        "provider_fingerprint_difference_tasks": [],
+        "v1_overflow_branch_used_on_right_only_successes": {
+          "pvlib__pvlib-python-1072": 0,
+          "pvlib__pvlib-python-1707": 26,
+          "pylint-dev__astroid-1268": 0
+        },
+        "warning": "Selected small cohorts, one stochastic run, repeated interim inspection; p-values and small-sample or degenerate bootstrap intervals do not establish causal or stable superiority.",
+        "holm_adjusted_exploratory_p": 1.0,
+        "contrast_family_size": 3
+      },
+      "truncate__vs__evidence_v1": {
+        "n": 10,
+        "left_method": "truncate",
+        "right_method": "evidence_v1",
+        "left": {
+          "n": 10,
+          "resolved": 3,
+          "submitted": 8,
+          "valid_patch": 6,
+          "input_tokens": 540244,
+          "output_tokens": 20171,
+          "total_tokens": 560415,
+          "http_requests": 163,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 1,
+          "success_rate": 0.3,
+          "mean_tokens": 56041.5,
+          "wilson95_descriptive": [
+            0.10779126740630399,
+            0.6032218525388472
+          ],
+          "tokens_per_success_including_failures": 186805.0,
+          "exit_counts": {
+            "Submitted": 8,
+            "LimitsExceeded": 2
+          }
+        },
+        "right": {
+          "n": 10,
+          "resolved": 3,
+          "submitted": 4,
+          "valid_patch": 3,
+          "input_tokens": 1070430,
+          "output_tokens": 32226,
+          "total_tokens": 1102656,
+          "http_requests": 256,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 182,
+          "api_errors": 0,
+          "repeated_operations": 11,
+          "success_rate": 0.3,
+          "mean_tokens": 110265.6,
+          "wilson95_descriptive": [
+            0.10779126740630399,
+            0.6032218525388472
+          ],
+          "tokens_per_success_including_failures": 367552.0,
+          "exit_counts": {
+            "Submitted": 4,
+            "LimitsExceeded": 6
+          }
+        },
+        "right_only_successes": [
+          "pylint-dev__astroid-1268"
+        ],
+        "left_only_successes": [
+          "pyvista__pyvista-4315"
+        ],
+        "rate_difference": 0.0,
+        "token_change_fraction": 0.9675704611760927,
+        "exact_two_sided_mcnemar_p_exploratory": 1.0,
+        "paired_task_percentile_bootstrap95_exploratory": [
+          -0.3,
+          0.3
+        ],
+        "bootstrap_seed_and_resamples": [
+          20261114,
+          10000
+        ],
+        "provider_fingerprint_difference_tasks": [],
+        "v1_overflow_branch_used_on_right_only_successes": {
+          "pylint-dev__astroid-1268": 0
+        },
+        "warning": "Selected small cohorts, one stochastic run, repeated interim inspection; p-values and small-sample or degenerate bootstrap intervals do not establish causal or stable superiority.",
+        "holm_adjusted_exploratory_p": 1.0,
+        "contrast_family_size": 3
+      },
+      "evidence_v0__vs__evidence_v1": {
+        "n": 10,
+        "left_method": "evidence_v0",
+        "right_method": "evidence_v1",
+        "left": {
+          "n": 10,
+          "resolved": 0,
+          "submitted": 1,
+          "valid_patch": 1,
+          "input_tokens": 945842,
+          "output_tokens": 26967,
+          "total_tokens": 972809,
+          "http_requests": 286,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 45,
+          "success_rate": 0.0,
+          "mean_tokens": 97280.9,
+          "wilson95_descriptive": [
+            2.7755575615628914e-17,
+            0.27753279986287815
+          ],
+          "tokens_per_success_including_failures": null,
+          "exit_counts": {
+            "LimitsExceeded": 9,
+            "Submitted": 1
+          }
+        },
+        "right": {
+          "n": 10,
+          "resolved": 3,
+          "submitted": 4,
+          "valid_patch": 3,
+          "input_tokens": 1070430,
+          "output_tokens": 32226,
+          "total_tokens": 1102656,
+          "http_requests": 256,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 182,
+          "api_errors": 0,
+          "repeated_operations": 11,
+          "success_rate": 0.3,
+          "mean_tokens": 110265.6,
+          "wilson95_descriptive": [
+            0.10779126740630399,
+            0.6032218525388472
+          ],
+          "tokens_per_success_including_failures": 367552.0,
+          "exit_counts": {
+            "Submitted": 4,
+            "LimitsExceeded": 6
+          }
+        },
+        "right_only_successes": [
+          "pvlib__pvlib-python-1072",
+          "pvlib__pvlib-python-1707",
+          "pylint-dev__astroid-1268"
+        ],
+        "left_only_successes": [],
+        "rate_difference": 0.3,
+        "token_change_fraction": 0.1334763555847036,
+        "exact_two_sided_mcnemar_p_exploratory": 0.25,
+        "paired_task_percentile_bootstrap95_exploratory": [
+          0.0,
+          0.6
+        ],
+        "bootstrap_seed_and_resamples": [
+          20261114,
+          10000
+        ],
+        "provider_fingerprint_difference_tasks": [],
+        "v1_overflow_branch_used_on_right_only_successes": {
+          "pvlib__pvlib-python-1072": 0,
+          "pvlib__pvlib-python-1707": 26,
+          "pylint-dev__astroid-1268": 0
+        },
+        "warning": "Selected small cohorts, one stochastic run, repeated interim inspection; p-values and small-sample or degenerate bootstrap intervals do not establish causal or stable superiority.",
+        "holm_adjusted_exploratory_p": 0.75,
+        "contrast_family_size": 3
+      }
+    },
+    "heldout/main": {
+      "original__vs__evidence_v1": {
+        "n": 12,
+        "left_method": "original",
+        "right_method": "evidence_v1",
+        "left": {
+          "n": 12,
+          "resolved": 2,
+          "submitted": 7,
+          "valid_patch": 6,
+          "input_tokens": 1054427,
+          "output_tokens": 40831,
+          "total_tokens": 1095258,
+          "http_requests": 207,
+          "window_abort": 2,
+          "cumulative_abort": 2,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 1,
+          "success_rate": 0.16666666666666666,
+          "mean_tokens": 91271.5,
+          "wilson95_descriptive": [
+            0.04696514218385531,
+            0.4480308622529653
+          ],
+          "tokens_per_success_including_failures": 547629.0,
+          "exit_counts": {
+            "LimitsExceeded": 1,
+            "Submitted": 7,
+            "ContextBudgetError": 4
+          }
+        },
+        "right": {
+          "n": 12,
+          "resolved": 2,
+          "submitted": 7,
+          "valid_patch": 6,
+          "input_tokens": 1272568,
+          "output_tokens": 40150,
+          "total_tokens": 1312718,
+          "http_requests": 213,
+          "window_abort": 0,
+          "cumulative_abort": 4,
+          "overflow_requests": 25,
+          "api_errors": 0,
+          "repeated_operations": 11,
+          "success_rate": 0.16666666666666666,
+          "mean_tokens": 109393.16666666667,
+          "wilson95_descriptive": [
+            0.04696514218385531,
+            0.4480308622529653
+          ],
+          "tokens_per_success_including_failures": 656359.0,
+          "exit_counts": {
+            "LimitsExceeded": 1,
+            "Submitted": 7,
+            "ContextBudgetError": 4
+          }
+        },
+        "right_only_successes": [
+          "pydata__xarray-4094"
+        ],
+        "left_only_successes": [
+          "mwaskom__seaborn-3190"
+        ],
+        "rate_difference": 0.0,
+        "token_change_fraction": 0.19854682640985044,
+        "exact_two_sided_mcnemar_p_exploratory": 1.0,
+        "paired_task_percentile_bootstrap95_exploratory": [
+          -0.25,
+          0.25
+        ],
+        "bootstrap_seed_and_resamples": [
+          20261114,
+          10000
+        ],
+        "provider_fingerprint_difference_tasks": [],
+        "v1_overflow_branch_used_on_right_only_successes": {
+          "pydata__xarray-4094": 0
+        },
+        "warning": "Selected small cohorts, one stochastic run, repeated interim inspection; p-values and small-sample or degenerate bootstrap intervals do not establish causal or stable superiority.",
+        "holm_adjusted_exploratory_p": 1.0,
+        "contrast_family_size": 3
+      },
+      "truncate__vs__evidence_v1": {
+        "n": 12,
+        "left_method": "truncate",
+        "right_method": "evidence_v1",
+        "left": {
+          "n": 12,
+          "resolved": 3,
+          "submitted": 10,
+          "valid_patch": 8,
+          "input_tokens": 1143903,
+          "output_tokens": 41020,
+          "total_tokens": 1184923,
+          "http_requests": 218,
+          "window_abort": 0,
+          "cumulative_abort": 2,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.25,
+          "mean_tokens": 98743.58333333333,
+          "wilson95_descriptive": [
+            0.08894166839405718,
+            0.5323053349335582
+          ],
+          "tokens_per_success_including_failures": 394974.3333333333,
+          "exit_counts": {
+            "Submitted": 10,
+            "ContextBudgetError": 2
+          }
+        },
+        "right": {
+          "n": 12,
+          "resolved": 2,
+          "submitted": 7,
+          "valid_patch": 6,
+          "input_tokens": 1272568,
+          "output_tokens": 40150,
+          "total_tokens": 1312718,
+          "http_requests": 213,
+          "window_abort": 0,
+          "cumulative_abort": 4,
+          "overflow_requests": 25,
+          "api_errors": 0,
+          "repeated_operations": 11,
+          "success_rate": 0.16666666666666666,
+          "mean_tokens": 109393.16666666667,
+          "wilson95_descriptive": [
+            0.04696514218385531,
+            0.4480308622529653
+          ],
+          "tokens_per_success_including_failures": 656359.0,
+          "exit_counts": {
+            "LimitsExceeded": 1,
+            "Submitted": 7,
+            "ContextBudgetError": 4
+          }
+        },
+        "right_only_successes": [
+          "mwaskom__seaborn-3010"
+        ],
+        "left_only_successes": [
+          "mwaskom__seaborn-2848",
+          "mwaskom__seaborn-3190"
+        ],
+        "rate_difference": -0.08333333333333334,
+        "token_change_fraction": 0.10785088988904756,
+        "exact_two_sided_mcnemar_p_exploratory": 1.0,
+        "paired_task_percentile_bootstrap95_exploratory": [
+          -0.3333333333333333,
+          0.16666666666666666
+        ],
+        "bootstrap_seed_and_resamples": [
+          20261114,
+          10000
+        ],
+        "provider_fingerprint_difference_tasks": [],
+        "v1_overflow_branch_used_on_right_only_successes": {
+          "mwaskom__seaborn-3010": 0
+        },
+        "warning": "Selected small cohorts, one stochastic run, repeated interim inspection; p-values and small-sample or degenerate bootstrap intervals do not establish causal or stable superiority.",
+        "holm_adjusted_exploratory_p": 1.0,
+        "contrast_family_size": 3
+      },
+      "evidence_v0__vs__evidence_v1": {
+        "n": 12,
+        "left_method": "evidence_v0",
+        "right_method": "evidence_v1",
+        "left": {
+          "n": 12,
+          "resolved": 1,
+          "submitted": 3,
+          "valid_patch": 2,
+          "input_tokens": 1741234,
+          "output_tokens": 47924,
+          "total_tokens": 1789158,
+          "http_requests": 320,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 25,
+          "success_rate": 0.08333333333333333,
+          "mean_tokens": 149096.5,
+          "wilson95_descriptive": [
+            0.014865094404917678,
+            0.35387991114110795
+          ],
+          "tokens_per_success_including_failures": 1789158.0,
+          "exit_counts": {
+            "LimitsExceeded": 9,
+            "Submitted": 3
+          }
+        },
+        "right": {
+          "n": 12,
+          "resolved": 2,
+          "submitted": 7,
+          "valid_patch": 6,
+          "input_tokens": 1272568,
+          "output_tokens": 40150,
+          "total_tokens": 1312718,
+          "http_requests": 213,
+          "window_abort": 0,
+          "cumulative_abort": 4,
+          "overflow_requests": 25,
+          "api_errors": 0,
+          "repeated_operations": 11,
+          "success_rate": 0.16666666666666666,
+          "mean_tokens": 109393.16666666667,
+          "wilson95_descriptive": [
+            0.04696514218385531,
+            0.4480308622529653
+          ],
+          "tokens_per_success_including_failures": 656359.0,
+          "exit_counts": {
+            "LimitsExceeded": 1,
+            "Submitted": 7,
+            "ContextBudgetError": 4
+          }
+        },
+        "right_only_successes": [
+          "mwaskom__seaborn-3010"
+        ],
+        "left_only_successes": [],
+        "rate_difference": 0.08333333333333333,
+        "token_change_fraction": -0.2662928595462223,
+        "exact_two_sided_mcnemar_p_exploratory": 1.0,
+        "paired_task_percentile_bootstrap95_exploratory": [
+          0.0,
+          0.25
+        ],
+        "bootstrap_seed_and_resamples": [
+          20261114,
+          10000
+        ],
+        "provider_fingerprint_difference_tasks": [],
+        "v1_overflow_branch_used_on_right_only_successes": {
+          "mwaskom__seaborn-3010": 0
+        },
+        "warning": "Selected small cohorts, one stochastic run, repeated interim inspection; p-values and small-sample or degenerate bootstrap intervals do not establish causal or stable superiority.",
+        "holm_adjusted_exploratory_p": 1.0,
+        "contrast_family_size": 3
+      }
+    }
+  },
+  "repository_strata": {
+    "development/main": {
+      "pvlib/pvlib-python": {
+        "original": {
+          "n": 5,
+          "resolved": 4,
+          "submitted": 4,
+          "valid_patch": 4,
+          "input_tokens": 337460,
+          "output_tokens": 8704,
+          "total_tokens": 346164,
+          "http_requests": 83,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 11,
+          "success_rate": 0.8,
+          "mean_tokens": 69232.8,
+          "wilson95_descriptive": [
+            0.3755346297625348,
+            0.9637758913675682
+          ],
+          "tokens_per_success_including_failures": 86541.0,
+          "exit_counts": {
+            "Submitted": 4,
+            "LimitsExceeded": 1
+          }
+        },
+        "evidence_v1": {
+          "n": 5,
+          "resolved": 5,
+          "submitted": 5,
+          "valid_patch": 5,
+          "input_tokens": 261196,
+          "output_tokens": 9751,
+          "total_tokens": 270947,
+          "http_requests": 53,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 1.0,
+          "mean_tokens": 54189.4,
+          "wilson95_descriptive": [
+            0.5655175352168389,
+            1.0
+          ],
+          "tokens_per_success_including_failures": 54189.4,
+          "exit_counts": {
+            "Submitted": 5
+          }
+        }
+      },
+      "pydicom/pydicom": {
+        "original": {
+          "n": 5,
+          "resolved": 1,
+          "submitted": 4,
+          "valid_patch": 2,
+          "input_tokens": 152476,
+          "output_tokens": 4972,
+          "total_tokens": 157448,
+          "http_requests": 44,
+          "window_abort": 1,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.2,
+          "mean_tokens": 31489.6,
+          "wilson95_descriptive": [
+            0.036224108632431695,
+            0.6244653702374652
+          ],
+          "tokens_per_success_including_failures": 157448.0,
+          "exit_counts": {
+            "Submitted": 4,
+            "ContextBudgetError": 1
+          }
+        },
+        "evidence_v1": {
+          "n": 5,
+          "resolved": 2,
+          "submitted": 4,
+          "valid_patch": 4,
+          "input_tokens": 464899,
+          "output_tokens": 13204,
+          "total_tokens": 478103,
+          "http_requests": 87,
+          "window_abort": 0,
+          "cumulative_abort": 1,
+          "overflow_requests": 16,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.4,
+          "mean_tokens": 95620.6,
+          "wilson95_descriptive": [
+            0.11762077423265177,
+            0.7692757187239805
+          ],
+          "tokens_per_success_including_failures": 239051.5,
+          "exit_counts": {
+            "Submitted": 4,
+            "ContextBudgetError": 1
+          }
+        }
+      },
+      "pylint-dev/astroid": {
+        "original": {
+          "n": 4,
+          "resolved": 1,
+          "submitted": 3,
+          "valid_patch": 3,
+          "input_tokens": 161855,
+          "output_tokens": 5958,
+          "total_tokens": 167813,
+          "http_requests": 55,
+          "window_abort": 1,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.25,
+          "mean_tokens": 41953.25,
+          "wilson95_descriptive": [
+            0.04558726080970238,
+            0.6993581574175893
+          ],
+          "tokens_per_success_including_failures": 167813.0,
+          "exit_counts": {
+            "ContextBudgetError": 1,
+            "Submitted": 3
+          }
+        },
+        "evidence_v1": {
+          "n": 4,
+          "resolved": 2,
+          "submitted": 3,
+          "valid_patch": 3,
+          "input_tokens": 323167,
+          "output_tokens": 7726,
+          "total_tokens": 330893,
+          "http_requests": 70,
+          "window_abort": 0,
+          "cumulative_abort": 1,
+          "overflow_requests": 13,
+          "api_errors": 0,
+          "repeated_operations": 4,
+          "success_rate": 0.5,
+          "mean_tokens": 82723.25,
+          "wilson95_descriptive": [
+            0.1500389891521544,
+            0.8499610108478456
+          ],
+          "tokens_per_success_including_failures": 165446.5,
+          "exit_counts": {
+            "ContextBudgetError": 1,
+            "Submitted": 3
+          }
+        }
+      },
+      "pyvista/pyvista": {
+        "original": {
+          "n": 1,
+          "resolved": 1,
+          "submitted": 1,
+          "valid_patch": 1,
+          "input_tokens": 24230,
+          "output_tokens": 1201,
+          "total_tokens": 25431,
+          "http_requests": 8,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 1.0,
+          "mean_tokens": 25431.0,
+          "wilson95_descriptive": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "tokens_per_success_including_failures": 25431.0,
+          "exit_counts": {
+            "Submitted": 1
+          }
+        },
+        "evidence_v1": {
+          "n": 1,
+          "resolved": 1,
+          "submitted": 1,
+          "valid_patch": 1,
+          "input_tokens": 21690,
+          "output_tokens": 1056,
+          "total_tokens": 22746,
+          "http_requests": 7,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 1.0,
+          "mean_tokens": 22746.0,
+          "wilson95_descriptive": [
+            0.20654931437724644,
+            0.9999999999999999
+          ],
+          "tokens_per_success_including_failures": 22746.0,
+          "exit_counts": {
+            "Submitted": 1
+          }
+        }
+      },
+      "sqlfluff/sqlfluff": {
+        "original": {
+          "n": 5,
+          "resolved": 1,
+          "submitted": 1,
+          "valid_patch": 1,
+          "input_tokens": 618199,
+          "output_tokens": 17025,
+          "total_tokens": 635224,
+          "http_requests": 101,
+          "window_abort": 2,
+          "cumulative_abort": 1,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.2,
+          "mean_tokens": 127044.8,
+          "wilson95_descriptive": [
+            0.036224108632431695,
+            0.6244653702374652
+          ],
+          "tokens_per_success_including_failures": 635224.0,
+          "exit_counts": {
+            "ContextBudgetError": 3,
+            "LimitsExceeded": 1,
+            "Submitted": 1
+          }
+        },
+        "evidence_v1": {
+          "n": 5,
+          "resolved": 1,
+          "submitted": 2,
+          "valid_patch": 1,
+          "input_tokens": 770861,
+          "output_tokens": 20020,
+          "total_tokens": 790881,
+          "http_requests": 115,
+          "window_abort": 0,
+          "cumulative_abort": 3,
+          "overflow_requests": 11,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.2,
+          "mean_tokens": 158176.2,
+          "wilson95_descriptive": [
+            0.036224108632431695,
+            0.6244653702374652
+          ],
+          "tokens_per_success_including_failures": 790881.0,
+          "exit_counts": {
+            "ContextBudgetError": 3,
+            "Submitted": 2
+          }
+        }
+      }
+    },
+    "development/pressure": {
+      "pvlib/pvlib-python": {
+        "original": {
+          "n": 3,
+          "resolved": 1,
+          "submitted": 1,
+          "valid_patch": 1,
+          "input_tokens": 76552,
+          "output_tokens": 4318,
+          "total_tokens": 80870,
+          "http_requests": 28,
+          "window_abort": 2,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.3333333333333333,
+          "mean_tokens": 26956.666666666668,
+          "wilson95_descriptive": [
+            0.061491944720398706,
+            0.7923403991979452
+          ],
+          "tokens_per_success_including_failures": 80870.0,
+          "exit_counts": {
+            "ContextBudgetError": 2,
+            "Submitted": 1
+          }
+        },
+        "evidence_v1": {
+          "n": 3,
+          "resolved": 2,
+          "submitted": 3,
+          "valid_patch": 2,
+          "input_tokens": 274060,
+          "output_tokens": 9817,
+          "total_tokens": 283877,
+          "http_requests": 67,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 45,
+          "api_errors": 0,
+          "repeated_operations": 5,
+          "success_rate": 0.6666666666666666,
+          "mean_tokens": 94625.66666666667,
+          "wilson95_descriptive": [
+            0.20765960080205476,
+            0.9385080552796012
+          ],
+          "tokens_per_success_including_failures": 141938.5,
+          "exit_counts": {
+            "Submitted": 3
+          }
+        }
+      },
+      "pydicom/pydicom": {
+        "original": {
+          "n": 2,
+          "resolved": 0,
+          "submitted": 0,
+          "valid_patch": 0,
+          "input_tokens": 108206,
+          "output_tokens": 3584,
+          "total_tokens": 111790,
+          "http_requests": 35,
+          "window_abort": 2,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.0,
+          "mean_tokens": 55895.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.6576197724933345
+          ],
+          "tokens_per_success_including_failures": null,
+          "exit_counts": {
+            "ContextBudgetError": 2
+          }
+        },
+        "evidence_v1": {
+          "n": 2,
+          "resolved": 0,
+          "submitted": 0,
+          "valid_patch": 0,
+          "input_tokens": 248448,
+          "output_tokens": 7396,
+          "total_tokens": 255844,
+          "http_requests": 60,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 43,
+          "api_errors": 0,
+          "repeated_operations": 3,
+          "success_rate": 0.0,
+          "mean_tokens": 127922.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.6576197724933345
+          ],
+          "tokens_per_success_including_failures": null,
+          "exit_counts": {
+            "LimitsExceeded": 2
+          }
+        }
+      },
+      "pylint-dev/astroid": {
+        "original": {
+          "n": 2,
+          "resolved": 0,
+          "submitted": 1,
+          "valid_patch": 1,
+          "input_tokens": 47803,
+          "output_tokens": 1990,
+          "total_tokens": 49793,
+          "http_requests": 25,
+          "window_abort": 1,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.0,
+          "mean_tokens": 24896.5,
+          "wilson95_descriptive": [
+            0.0,
+            0.6576197724933345
+          ],
+          "tokens_per_success_including_failures": null,
+          "exit_counts": {
+            "ContextBudgetError": 1,
+            "Submitted": 1
+          }
+        },
+        "evidence_v1": {
+          "n": 2,
+          "resolved": 1,
+          "submitted": 1,
+          "valid_patch": 1,
+          "input_tokens": 148446,
+          "output_tokens": 3812,
+          "total_tokens": 152258,
+          "http_requests": 39,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 22,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.5,
+          "mean_tokens": 76129.0,
+          "wilson95_descriptive": [
+            0.09453120573423457,
+            0.9054687942657654
+          ],
+          "tokens_per_success_including_failures": 152258.0,
+          "exit_counts": {
+            "LimitsExceeded": 1,
+            "Submitted": 1
+          }
+        }
+      },
+      "pyvista/pyvista": {
+        "original": {
+          "n": 1,
+          "resolved": 0,
+          "submitted": 0,
+          "valid_patch": 0,
+          "input_tokens": 13390,
+          "output_tokens": 1139,
+          "total_tokens": 14529,
+          "http_requests": 6,
+          "window_abort": 1,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.0,
+          "mean_tokens": 14529.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.7934506856227534
+          ],
+          "tokens_per_success_including_failures": null,
+          "exit_counts": {
+            "ContextBudgetError": 1
+          }
+        },
+        "evidence_v1": {
+          "n": 1,
+          "resolved": 0,
+          "submitted": 0,
+          "valid_patch": 0,
+          "input_tokens": 131098,
+          "output_tokens": 3347,
+          "total_tokens": 134445,
+          "http_requests": 30,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 24,
+          "api_errors": 0,
+          "repeated_operations": 2,
+          "success_rate": 0.0,
+          "mean_tokens": 134445.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.7934506856227534
+          ],
+          "tokens_per_success_including_failures": null,
+          "exit_counts": {
+            "LimitsExceeded": 1
+          }
+        }
+      },
+      "sqlfluff/sqlfluff": {
+        "original": {
+          "n": 2,
+          "resolved": 0,
+          "submitted": 0,
+          "valid_patch": 0,
+          "input_tokens": 41854,
+          "output_tokens": 2119,
+          "total_tokens": 43973,
+          "http_requests": 15,
+          "window_abort": 2,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.0,
+          "mean_tokens": 21986.5,
+          "wilson95_descriptive": [
+            0.0,
+            0.6576197724933345
+          ],
+          "tokens_per_success_including_failures": null,
+          "exit_counts": {
+            "ContextBudgetError": 2
+          }
+        },
+        "evidence_v1": {
+          "n": 2,
+          "resolved": 0,
+          "submitted": 0,
+          "valid_patch": 0,
+          "input_tokens": 268378,
+          "output_tokens": 7854,
+          "total_tokens": 276232,
+          "http_requests": 60,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 48,
+          "api_errors": 0,
+          "repeated_operations": 1,
+          "success_rate": 0.0,
+          "mean_tokens": 138116.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.6576197724933345
+          ],
+          "tokens_per_success_including_failures": null,
+          "exit_counts": {
+            "LimitsExceeded": 2
+          }
+        }
+      }
+    },
+    "heldout/main": {
+      "mwaskom/seaborn": {
+        "original": {
+          "n": 4,
+          "resolved": 2,
+          "submitted": 2,
+          "valid_patch": 2,
+          "input_tokens": 472718,
+          "output_tokens": 8726,
+          "total_tokens": 481444,
+          "http_requests": 92,
+          "window_abort": 0,
+          "cumulative_abort": 1,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 1,
+          "success_rate": 0.5,
+          "mean_tokens": 120361.0,
+          "wilson95_descriptive": [
+            0.1500389891521544,
+            0.8499610108478456
+          ],
+          "tokens_per_success_including_failures": 240722.0,
+          "exit_counts": {
+            "Submitted": 2,
+            "ContextBudgetError": 1,
+            "LimitsExceeded": 1
+          }
+        },
+        "evidence_v1": {
+          "n": 4,
+          "resolved": 1,
+          "submitted": 1,
+          "valid_patch": 1,
+          "input_tokens": 510633,
+          "output_tokens": 8739,
+          "total_tokens": 519372,
+          "http_requests": 85,
+          "window_abort": 0,
+          "cumulative_abort": 2,
+          "overflow_requests": 15,
+          "api_errors": 0,
+          "repeated_operations": 9,
+          "success_rate": 0.25,
+          "mean_tokens": 129843.0,
+          "wilson95_descriptive": [
+            0.04558726080970238,
+            0.6993581574175893
+          ],
+          "tokens_per_success_including_failures": 519372.0,
+          "exit_counts": {
+            "ContextBudgetError": 2,
+            "Submitted": 1,
+            "LimitsExceeded": 1
+          }
+        }
+      },
+      "pallets/flask": {
+        "original": {
+          "n": 3,
+          "resolved": 0,
+          "submitted": 3,
+          "valid_patch": 3,
+          "input_tokens": 145331,
+          "output_tokens": 6268,
+          "total_tokens": 151599,
+          "http_requests": 43,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.0,
+          "mean_tokens": 50533.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.561497031755032
+          ],
+          "tokens_per_success_including_failures": null,
+          "exit_counts": {
+            "Submitted": 3
+          }
+        },
+        "evidence_v1": {
+          "n": 3,
+          "resolved": 0,
+          "submitted": 3,
+          "valid_patch": 3,
+          "input_tokens": 225232,
+          "output_tokens": 6831,
+          "total_tokens": 232063,
+          "http_requests": 47,
+          "window_abort": 0,
+          "cumulative_abort": 0,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.0,
+          "mean_tokens": 77354.33333333333,
+          "wilson95_descriptive": [
+            0.0,
+            0.561497031755032
+          ],
+          "tokens_per_success_including_failures": null,
+          "exit_counts": {
+            "Submitted": 3
+          }
+        }
+      },
+      "pydata/xarray": {
+        "original": {
+          "n": 5,
+          "resolved": 0,
+          "submitted": 2,
+          "valid_patch": 1,
+          "input_tokens": 436378,
+          "output_tokens": 25837,
+          "total_tokens": 462215,
+          "http_requests": 72,
+          "window_abort": 2,
+          "cumulative_abort": 1,
+          "overflow_requests": 0,
+          "api_errors": 0,
+          "repeated_operations": 0,
+          "success_rate": 0.0,
+          "mean_tokens": 92443.0,
+          "wilson95_descriptive": [
+            5.551115123125783e-17,
+            0.4344824647831612
+          ],
+          "tokens_per_success_including_failures": null,
+          "exit_counts": {
+            "ContextBudgetError": 3,
+            "Submitted": 2
+          }
+        },
+        "evidence_v1": {
+          "n": 5,
+          "resolved": 1,
+          "submitted": 3,
+          "valid_patch": 2,
+          "input_tokens": 536703,
+          "output_tokens": 24580,
+          "total_tokens": 561283,
+          "http_requests": 81,
+          "window_abort": 0,
+          "cumulative_abort": 2,
+          "overflow_requests": 10,
+          "api_errors": 0,
+          "repeated_operations": 2,
+          "success_rate": 0.2,
+          "mean_tokens": 112256.6,
+          "wilson95_descriptive": [
+            0.036224108632431695,
+            0.6244653702374652
+          ],
+          "tokens_per_success_including_failures": 561283.0,
+          "exit_counts": {
+            "Submitted": 3,
+            "ContextBudgetError": 2
+          }
+        }
+      }
+    }
+  },
+  "campaign_known_actual_tokens_all_attempts": 22362283,
+  "campaign_unknown_reserved_tokens_not_actual_usage": 54862,
+  "prior_reserved_tokens_not_added_to_actual_usage": 504519,
+  "all_source_operational_environment_amendments": [
+    "<ARCHIVE_ROOT>/artifacts/research_v2/full_campaign_flask311_recovery_20261114T072605Z/final_environment_amendment.json",
+    "<ARCHIVE_ROOT>/artifacts/research_v2/full_campaign_flask311_recovery_20261114T072605Z/flask311_environment_amendment.json",
+    "<ARCHIVE_ROOT>/artifacts/research_v2/full_campaign_flask311_recovery_20261114T072605Z/heldout_controls_amendment.json",
+    "<ARCHIVE_ROOT>/artifacts/research_v2/full_campaign_flask311_recovery_20261114T072605Z/heldout_environment_amendment.json"
+  ],
+  "limitations": [
+    "QEMU-adapted protocol; not an official Docker leaderboard score.",
+    "Backend model revision is not pinned; provider fingerprints and temporal confounding remain.",
+    "Single runs, selected development and environment-compatible heldout cohorts; no broad population claim.",
+    "Module ablation discordances did not activate the disabled branches in the completed audit; no module-specific causal claim.",
+    "Fit-first alone and provider drift confound attribution of full-v1 gains to evidence selection.",
+    "Auxiliary GPU and low-priority preparation overlap wall time; no latency superiority claim.",
+    "Historical model Invalid runs retain their capped attempts and are excluded from model success denominators.",
+    "Environment revisions apply equally to four methods within each recovered task; source histories remain distinct."
+  ],
+  "fallacy_scan_11_categories": {
+    "Simpson": "Cohort, setting and repository strata are exposed; no pooled-population improvement claim.",
+    "Ecological": "Task is the pairing unit; group counts are not distinct problems or developer-level effects.",
+    "Berkson": "Environment-compatible selected repositories restrict generalization.",
+    "Collider": "Task environment controls precede inference and apply to all methods; Invalid exclusions remain explicit.",
+    "Base_rate": "Planned, valid and paired denominators, submissions and actual repairs are distinguished.",
+    "Regression_to_mean": "Three historically tuned pilot tasks are outside the novel cohorts; not a pre/post-only claim.",
+    "Survivorship": "All Invalids, retry costs and failed submissions are retained; no working-tree substitution.",
+    "Look_elsewhere": "Exploratory contrast families and reference Holm adjustments are explicit; no winner-only testing.",
+    "Forking_paths": "Frozen cohorts/configs are retained; interim development inspection and operational amendments are disclosed.",
+    "Causation": "Provider drift, module branch activation and one stochastic run limit component attribution.",
+    "Reverse_causality": "Frozen method assignment precedes these outcomes; observed winners do not redefine configurations."
+  }
+}

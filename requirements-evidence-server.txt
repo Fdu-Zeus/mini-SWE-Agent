@@ -1,0 +1,3 @@
+-e .[evidence]
+pytest
+pytest-asyncio

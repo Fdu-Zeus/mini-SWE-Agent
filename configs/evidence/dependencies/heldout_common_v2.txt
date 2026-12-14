@@ -1,0 +1,29 @@
+# Operator-only environment preparation, from public runtime/test requirements.
+# Already installed base numerical/test wheels are reused; no hidden outcomes guide pins.
+Flask==2.2.5
+Jinja2==3.1.2
+MarkupSafe==2.1.3
+Werkzeug==2.2.3
+itsdangerous==2.1.2
+click==8.1.7
+importlib-metadata==6.8.0
+zipp==3.17.0
+blinker==1.6.2
+asgiref==3.7.2
+flit_core==3.9.0
+editables==0.5
+setuptools-scm==7.1.0
+packaging==23.2
+tomli==2.0.1
+dask==2022.2.1
+cloudpickle==2.2.1
+fsspec==2023.10.0
+partd==1.4.1
+toolz==0.12.0
+locket==1.0.0
+bottleneck==1.3.7
+statsmodels==0.13.5
+patsy==0.5.3
+netCDF4==1.6.5
+cftime==1.6.3
+h5netcdf==1.3.0

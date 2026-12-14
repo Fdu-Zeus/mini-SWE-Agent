@@ -1,0 +1,18 @@
+{
+  "phase": "OFFLINE_REPRODUCTION_ASSETS_LOCALLY_VERIFIED",
+  "at_utc": "2026-11-14T08:12:00.050980+00:00",
+  "archive_bytes": 1405409977,
+  "archive_sha256": "b36d09b035afc23ce3467318f1d5ead0b19ca33399978cb3ad994da6088d5263",
+  "tokenizer_revision": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+  "tokenizer_asset_hashes_verified": 3,
+  "base_image_matches_archived_upstream_sha256sums": true,
+  "signature_file_and_original_trust_provenance_present": true,
+  "new_cryptographic_signature_validation_performed": false,
+  "frozen_source_files_verified": 18,
+  "task_repository_bundles": 38,
+  "host_and_guest_dependency_records_present": true,
+  "project_secret_paths_present": false,
+  "remote_full_archive_created": false,
+  "formal_results_modified": false,
+  "model_calls": 0
+}

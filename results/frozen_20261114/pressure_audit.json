@@ -1,0 +1,191 @@
+{
+  "created_at": 1794540045.8438926,
+  "manifest_sha256": "fdbd0cf18738b58c970fddefe53f45c3ab36199b9e3b915c304cff468f4694ad",
+  "protocol": {
+    "context_window": 8192,
+    "output_reserve": 2048,
+    "safety_margin": 1024,
+    "input_limit": 5120,
+    "evidence_budget": 2048,
+    "maximum_requests": 30,
+    "maximum_actual_tokens": 200000,
+    "agent_wall_seconds": 1800
+  },
+  "summaries": {
+    "original": {
+      "n": 10,
+      "successes": 1,
+      "success_rate": 0.1,
+      "total_tokens": 300955,
+      "mean_tokens": 30095.5,
+      "tokens_per_success_all_trials_included": 300955.0,
+      "http_requests": 109,
+      "exit_statuses": {
+        "ContextBudgetError": 8,
+        "Submitted": 2
+      },
+      "submitted": 2,
+      "valid_patch": 2,
+      "overflow_tasks": [],
+      "overflow_requests": 0,
+      "request_errors": 0,
+      "fingerprints": [
+        "vllm-0.32.0-tp8-dp2-ep-8139e5fa"
+      ],
+      "successes_same_tasks_16k": 3,
+      "valid_same_tasks_16k": 10
+    },
+    "truncate": {
+      "n": 10,
+      "successes": 3,
+      "success_rate": 0.3,
+      "total_tokens": 560415,
+      "mean_tokens": 56041.5,
+      "tokens_per_success_all_trials_included": 186805.0,
+      "http_requests": 163,
+      "exit_statuses": {
+        "Submitted": 8,
+        "LimitsExceeded": 2
+      },
+      "submitted": 8,
+      "valid_patch": 6,
+      "overflow_tasks": [],
+      "overflow_requests": 0,
+      "request_errors": 0,
+      "fingerprints": [
+        "vllm-0.32.0-tp8-dp2-ep-8139e5fa"
+      ],
+      "successes_same_tasks_16k": 4,
+      "valid_same_tasks_16k": 10
+    },
+    "evidence_v0": {
+      "n": 10,
+      "successes": 0,
+      "success_rate": 0.0,
+      "total_tokens": 972809,
+      "mean_tokens": 97280.9,
+      "tokens_per_success_all_trials_included": null,
+      "http_requests": 286,
+      "exit_statuses": {
+        "Submitted": 1,
+        "LimitsExceeded": 9
+      },
+      "submitted": 1,
+      "valid_patch": 1,
+      "overflow_tasks": [],
+      "overflow_requests": 0,
+      "request_errors": 0,
+      "fingerprints": [
+        "vllm-0.32.0-tp8-dp2-ep-8139e5fa"
+      ],
+      "successes_same_tasks_16k": 0,
+      "valid_same_tasks_16k": 9
+    },
+    "evidence_v1": {
+      "n": 10,
+      "successes": 3,
+      "success_rate": 0.3,
+      "total_tokens": 1102656,
+      "mean_tokens": 110265.6,
+      "tokens_per_success_all_trials_included": 367552.0,
+      "http_requests": 256,
+      "exit_statuses": {
+        "Submitted": 4,
+        "LimitsExceeded": 6
+      },
+      "submitted": 4,
+      "valid_patch": 3,
+      "overflow_tasks": [
+        "pvlib__pvlib-python-1707",
+        "pydicom__pydicom-901",
+        "pylint-dev__astroid-1333",
+        "pyvista__pyvista-4315",
+        "sqlfluff__sqlfluff-1763",
+        "pvlib__pvlib-python-1154",
+        "pydicom__pydicom-1413",
+        "sqlfluff__sqlfluff-1625"
+      ],
+      "overflow_requests": 182,
+      "request_errors": 0,
+      "fingerprints": [
+        "vllm-0.32.0-tp8-dp2-ep-8139e5fa"
+      ],
+      "successes_same_tasks_16k": 5,
+      "valid_same_tasks_16k": 10
+    }
+  },
+  "paired_comparisons": {
+    "original_vs_evidence_v1": {
+      "n": 10,
+      "right_only_successes": [
+        "pvlib__pvlib-python-1707",
+        "pylint-dev__astroid-1268",
+        "pvlib__pvlib-python-1072"
+      ],
+      "left_only_successes": [
+        "pvlib__pvlib-python-1154"
+      ],
+      "exact_two_sided_mcnemar_p": 0.625
+    },
+    "truncate_vs_evidence_v1": {
+      "n": 10,
+      "right_only_successes": [
+        "pylint-dev__astroid-1268"
+      ],
+      "left_only_successes": [
+        "pyvista__pyvista-4315"
+      ],
+      "exact_two_sided_mcnemar_p": 1
+    },
+    "evidence_v0_vs_evidence_v1": {
+      "n": 10,
+      "right_only_successes": [
+        "pvlib__pvlib-python-1707",
+        "pylint-dev__astroid-1268",
+        "pvlib__pvlib-python-1072"
+      ],
+      "left_only_successes": [],
+      "exact_two_sided_mcnemar_p": 0.25
+    }
+  },
+  "sensitivity_excluding_engineering_exposed_pvlib1707": {
+    "successes": {
+      "original": 1,
+      "truncate": 2,
+      "evidence_v0": 0,
+      "evidence_v1": 2
+    },
+    "paired_original_vs_v1": {
+      "n": 9,
+      "right_only_successes": [
+        "pylint-dev__astroid-1268",
+        "pvlib__pvlib-python-1072"
+      ],
+      "left_only_successes": [
+        "pvlib__pvlib-python-1154"
+      ],
+      "exact_two_sided_mcnemar_p": 1
+    },
+    "paired_truncate_vs_v1": {
+      "n": 9,
+      "right_only_successes": [
+        "pylint-dev__astroid-1268"
+      ],
+      "left_only_successes": [
+        "pyvista__pyvista-4315"
+      ],
+      "exact_two_sided_mcnemar_p": 1
+    }
+  },
+  "v1_token_increase_vs_original_percent": 266.3856722765862,
+  "v1_token_increase_vs_truncate_percent": 96.75704611760926,
+  "limitations": [
+    "Ten paired development tasks with one run per method; no heldout conclusion.",
+    "Only V1 logs selection_trigger=overflow; zero counts for legacy methods do not indicate zero context pressure.",
+    "Compression-triggered subgroups are selected after observing trajectories and support descriptive mechanism analysis only.",
+    "Pressure setting also halves the evidence budget from4096 to2048; the window change is not the only factor.",
+    "PVlib1707 was exposed during engineering validation; exclusion sensitivity is reported.",
+    "Astroid1333/original/pressure overlaps a prior HAMI auxiliary diagnostic incident; wall-time comparisons are omitted.",
+    "Observed full-system differences do not isolate selection, ledger, or recovery contributions."
+  ]
+}

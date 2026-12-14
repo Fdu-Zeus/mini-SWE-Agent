@@ -1,0 +1,82 @@
+﻿{
+    "sqlfluff__sqlfluff-1517.bundle":  {
+                                           "bytes":  1136040,
+                                           "sha256":  "f5753187bd771d8c55435d1bf3104a11d917ab7708c70272067a217676817035"
+                                       },
+    "sqlfluff__sqlfluff-1763.bundle":  {
+                                           "bytes":  1246505,
+                                           "sha256":  "205df414a183ce9d2d7e082ff8310dc73a841649742e0829ea561ae3965b8368"
+                                       },
+    "pydicom__pydicom-1413.bundle":  {
+                                         "bytes":  2259657,
+                                         "sha256":  "ae1ddef61002380e8826cae866130d987b65ad5ad8f2af8e5a0c9a723ca9d1ef"
+                                     },
+    "sqlfluff__sqlfluff-1733.bundle":  {
+                                           "bytes":  1245180,
+                                           "sha256":  "36341091d30830aa965cc9fc3b4f1046441e0335b040c88c150b5c58a561a883"
+                                       },
+    "sqlfluff__sqlfluff-2419.bundle":  {
+                                           "bytes":  1503179,
+                                           "sha256":  "4f8f7d7445ed44bb804f302ae40c603ddbc917258607413fb2627f04c5721d12"
+                                       },
+    "pydicom__pydicom-901.bundle":  {
+                                        "bytes":  6991124,
+                                        "sha256":  "faef5ad38b6b5ae8d330036bced1cf4b163a12d11aaa1465e3b74df4c51876b1"
+                                    },
+    "pvlib__pvlib-python-1154.bundle":  {
+                                            "bytes":  27622119,
+                                            "sha256":  "d1d3ac6c0ec1647ca3926cc8bbed2272c6674f8f166d2e7cdcc0c98d8bab581f"
+                                        },
+    "pvlib__pvlib-python-1606.bundle":  {
+                                            "bytes":  34717593,
+                                            "sha256":  "2e91c7ccbb28f6c797b261e8fe0b401ce0dd5327596de2bb7f348259072ac3d4"
+                                        },
+    "pydicom__pydicom-1256.bundle":  {
+                                         "bytes":  2180182,
+                                         "sha256":  "81200c249c76da49b9624e6df0891dff0b207f7391f79aa92e1337cdd1339f4e"
+                                     },
+    "pydicom__pydicom-1694.bundle":  {
+                                         "bytes":  2288029,
+                                         "sha256":  "d7b43179e808440b8b5a2e78ec696e8806a950a8301b1f6bc3b2c55ca2e83daf"
+                                     },
+    "sqlfluff__sqlfluff-1625.bundle":  {
+                                           "bytes":  1183624,
+                                           "sha256":  "ada88f9600af7bec049ca0f81b3d3c26d3a5e6e55cdc8becbb7d808daf1c277e"
+                                       },
+    "pylint-dev__astroid-1866.bundle":  {
+                                            "bytes":  505380,
+                                            "sha256":  "7ef02ccb6883d87ab5d791ce3ced456535e0f48f986bc027ef3c3ccb5c5df455"
+                                        },
+    "pvlib__pvlib-python-1072.bundle":  {
+                                            "bytes":  27419283,
+                                            "sha256":  "b611e5f3e1cae0d1307439f02d89633e0c1da50462c2150dc4f9954870ca6ded"
+                                        },
+    "pvlib__pvlib-python-1854.bundle":  {
+                                            "bytes":  34737877,
+                                            "sha256":  "aa4f5510b2589c95ce767d85122862361b62373a2d3ba853e15ae6cf5b25b528"
+                                        },
+    "pyvista__pyvista-4315.bundle":  {
+                                         "bytes":  106680840,
+                                         "sha256":  "1418adf96696b3c9b15e0683bac211ad1a3e4396f2ae5270894846c11a86f968"
+                                     },
+    "pylint-dev__astroid-1268.bundle":  {
+                                            "bytes":  456517,
+                                            "sha256":  "260a3166ac21a45892f8d7d57e2298720515de807bdcdd1858f6fd61b46b90ea"
+                                        },
+    "pvlib__pvlib-python-1707.bundle":  {
+                                            "bytes":  35180897,
+                                            "sha256":  "2271cf550f18ef284c754e6ce5cd28b16b613b3fcbb75c5ddfc2579758fd1bac"
+                                        },
+    "pylint-dev__astroid-1978.bundle":  {
+                                            "bytes":  515664,
+                                            "sha256":  "97bf6c9487bc2f6affc164af75b1d5982beeda140e46ee176ab43b2ff27d5d6b"
+                                        },
+    "pylint-dev__astroid-1333.bundle":  {
+                                            "bytes":  470104,
+                                            "sha256":  "b3166389368154043ee51dae3d4f0bf55457eb7994b52ad6f5d82a9f83b0ca70"
+                                        },
+    "pydicom__pydicom-1139.bundle":  {
+                                         "bytes":  1917104,
+                                         "sha256":  "3f41850d8fa3ea479d5e2d458a446cc343c7d6f9bc89651ee9ed752b5c4b855a"
+                                     }
+}

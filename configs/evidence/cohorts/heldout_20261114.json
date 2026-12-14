@@ -1,0 +1,130 @@
+{
+  "dataset": "princeton-nlp/SWE-bench_Lite",
+  "revision": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+  "split": "test",
+  "sampling": "all tasks in predeclared pure-Python repos supported by bounded offline pytest/CPython preparation; SHA256 order; no outcomes read",
+  "eligibility_repos": [
+    "mwaskom/seaborn",
+    "pallets/flask",
+    "pydata/xarray"
+  ],
+  "ordered_tasks": [
+    {
+      "instance_id": "pydata__xarray-4248",
+      "repo": "pydata/xarray",
+      "version": "0.12",
+      "base_commit": "98dc1f4ea18738492e074e9e51ddfed5cd30ab94"
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3190",
+      "repo": "mwaskom/seaborn",
+      "version": "0.12",
+      "base_commit": "4a9e54962a29c12a8b103d75f838e0e795a6974d"
+    },
+    {
+      "instance_id": "pallets__flask-4045",
+      "repo": "pallets/flask",
+      "version": "2.0",
+      "base_commit": "d8c37f43724cd9fb0870f77877b7c4c7e38a19e0"
+    },
+    {
+      "instance_id": "pallets__flask-5063",
+      "repo": "pallets/flask",
+      "version": "2.3",
+      "base_commit": "182ce3dd15dfa3537391c3efaf9c3ff407d134d4"
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3407",
+      "repo": "mwaskom/seaborn",
+      "version": "0.13",
+      "base_commit": "515286e02be3e4c0ff2ef4addb34a53c4a676ee4"
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3010",
+      "repo": "mwaskom/seaborn",
+      "version": "0.12",
+      "base_commit": "0f5a013e2cf43562deec3b879458e59a73853813"
+    },
+    {
+      "instance_id": "pydata__xarray-4493",
+      "repo": "pydata/xarray",
+      "version": "0.12",
+      "base_commit": "a5f53e203c52a7605d5db799864046471115d04f"
+    },
+    {
+      "instance_id": "mwaskom__seaborn-2848",
+      "repo": "mwaskom/seaborn",
+      "version": "0.12",
+      "base_commit": "94621cef29f80282436d73e8d2c0aa76dab81273"
+    },
+    {
+      "instance_id": "pydata__xarray-5131",
+      "repo": "pydata/xarray",
+      "version": "0.12",
+      "base_commit": "e56905889c836c736152b11a7e6117a229715975"
+    },
+    {
+      "instance_id": "pydata__xarray-3364",
+      "repo": "pydata/xarray",
+      "version": "0.12",
+      "base_commit": "863e49066ca4d61c9adfe62aca3bf21b90e1af8c"
+    },
+    {
+      "instance_id": "pydata__xarray-4094",
+      "repo": "pydata/xarray",
+      "version": "0.12",
+      "base_commit": "a64cf2d5476e7bbda099b34c40b7be1880dbd39a"
+    },
+    {
+      "instance_id": "pallets__flask-4992",
+      "repo": "pallets/flask",
+      "version": "2.3",
+      "base_commit": "4c288bc97ea371817199908d0d9b12de9dae327e"
+    }
+  ],
+  "pilot_ids": [
+    "pydata__xarray-4248",
+    "mwaskom__seaborn-3190",
+    "pallets__flask-4045",
+    "pallets__flask-5063",
+    "mwaskom__seaborn-3407",
+    "mwaskom__seaborn-3010",
+    "pydata__xarray-4493",
+    "mwaskom__seaborn-2848",
+    "pydata__xarray-5131",
+    "pydata__xarray-3364",
+    "pydata__xarray-4094",
+    "pallets__flask-4992"
+  ],
+  "medium_ids": [
+    "pydata__xarray-4248",
+    "mwaskom__seaborn-3190",
+    "pallets__flask-4045",
+    "pallets__flask-5063",
+    "mwaskom__seaborn-3407",
+    "mwaskom__seaborn-3010",
+    "pydata__xarray-4493",
+    "mwaskom__seaborn-2848",
+    "pydata__xarray-5131",
+    "pydata__xarray-3364",
+    "pydata__xarray-4094",
+    "pallets__flask-4992"
+  ],
+  "large_ids": [
+    "pydata__xarray-4248",
+    "mwaskom__seaborn-3190",
+    "pallets__flask-4045",
+    "pallets__flask-5063",
+    "mwaskom__seaborn-3407",
+    "mwaskom__seaborn-3010",
+    "pydata__xarray-4493",
+    "mwaskom__seaborn-2848",
+    "pydata__xarray-5131",
+    "pydata__xarray-3364",
+    "pydata__xarray-4094",
+    "pallets__flask-4992"
+  ],
+  "created_at": 1794194321.915932,
+  "limitations": "Restricted repository domain; not representative of all 300 SWE-bench Lite tests. No algorithm tuning from test outcomes.",
+  "excluded_before_evaluation": "requests public tests depend on external httpbin; no outbound guest network; excluded before any heldout labels/control/model results accessed"
+}

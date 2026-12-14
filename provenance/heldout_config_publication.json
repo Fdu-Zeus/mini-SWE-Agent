@@ -1,0 +1,132 @@
+{
+  "evidence_v0.yaml": {
+    "original_sha256": "98f386e59afc3b262535980069644d1b6762f16e24edcf623bf52a3f03fcce00",
+    "published_sha256": "2228b8f06fa44511911c5fb4a3ef14ed3822259dffba194781505b03b58549cb",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  },
+  "evidence_v0_pressure.yaml": {
+    "original_sha256": "0f9018a903a3c34eb89e76e8fde4ad322c537bb1ce236eba1cd84775bbf624de",
+    "published_sha256": "cdf593811e00fe39cae7c4809192aebd18aab502b5e078559a95ec153c461f61",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  },
+  "evidence_v1.yaml": {
+    "original_sha256": "997567eb8c9af982b6dfdae9686790c6b0a19910d1b802647a43dc6a995dc62a",
+    "published_sha256": "d2e8dbb1acf364c515f21e040506b3fddd7f44ca3e7f8f2430e6c4bf6df1506c",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  },
+  "evidence_v1_pressure.yaml": {
+    "original_sha256": "addb1a0d718b926c575a5fb8c2cfd8b9e43e117e0c8277b905042a64b0d5f0e3",
+    "published_sha256": "5a978519653843443b95f9f151e3ff8b41b1ed75dec62f134f490aff11c91abd",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  },
+  "fit_first_only.yaml": {
+    "original_sha256": "75e8a6d60ff3204631313be0820f9021007dbf32710acd0df6b458cfb691f06d",
+    "published_sha256": "4b2bff333418a05a244c3250a0e025d6d0f5cb566e7933e4a6cd0b29ff836c00",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  },
+  "fit_first_plus_ledger.yaml": {
+    "original_sha256": "7b4065ad0e29ebfd465c9dcae0b44eef56887618f7da8af0b655e3bf57fd27d0",
+    "published_sha256": "05500595f9dd966ae8224d7cf093b6c5849da895071b26ce6751840c6c68c144",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  },
+  "original.yaml": {
+    "original_sha256": "66cda532d4edefecf07b0a29902935c1756f0cd700d57d2ec4c128444d1c1e93",
+    "published_sha256": "3d3a14bac1e694a53909b8f4043c56e85608c762306e235bac1c7c927508d6f5",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  },
+  "original_pressure.yaml": {
+    "original_sha256": "c954541e6ef8ee096bdd60616878a0cf9487bf78f54df73d6e654509354b7f84",
+    "published_sha256": "6b709c3d00b6863c8420058c3c9f4048c8fc76924756c52d8bb636dac1f187a4",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  },
+  "truncate.yaml": {
+    "original_sha256": "bc361f6b99c77aea68d84726c7902462f92eb64c7dd371db9216511c92a79f49",
+    "published_sha256": "3b6391ca4f4bc05d5c9ba2182c6406219e66636f868d85829a016e733e3bbfa9",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  },
+  "truncate_pressure.yaml": {
+    "original_sha256": "0af3a4ceb41178cde1b89534626b798df028f046d3433b5036b37ce56db9153b",
+    "published_sha256": "621b226100c7658129185adde01340ff880698e7b93a85a7d06b79e4b7804c59",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  },
+  "without_coverage.yaml": {
+    "original_sha256": "b7eb3ede286e896c2994c8a3ac1142c03b4ddb717e934d89b81f7b299c76edd9",
+    "published_sha256": "0a21336d5d6c9f29e9e1b7d00655ee84a7a6b09242b447c5f5778bda09236c55",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  },
+  "without_recovery.yaml": {
+    "original_sha256": "c82d74360c872a9b0c265c0d6f5257b42c66bd51ba80322c8cf0bc7d0a9e9afd",
+    "published_sha256": "3d70a19a37367a5e7cbc764051052894825a7d6942fb41e41973440c0496a455",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  },
+  "without_state.yaml": {
+    "original_sha256": "32688c0e545f36cb522f5ae98d99195144222117d80e8f70e81b32bfea5d6ef1",
+    "published_sha256": "ee210920237ee5917ce795830e87da9e1f932b8724c84bb3b03b8169ac628bd3",
+    "changes": [
+      "remove local credential-file field; use CFFF_API_KEY environment",
+      "replace campus endpoint/Host with explicit operator-provided endpoint",
+      "make Tokenizer directory repository-relative"
+    ],
+    "algorithm_and_budget_fields_unchanged": true
+  }
+}

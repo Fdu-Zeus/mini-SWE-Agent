@@ -1,0 +1,20 @@
+{
+  "src/minisweagent/evidence/observed.py": "f76daa97be6f6552f17bbcb415f1c21bc264e1927dc9a75f76d192d5f32deac4",
+  "src/minisweagent/evidence/glm_tokens.py": "2883ed160dbca7845087301a3dff06ba6fa667809222bb44e31550ee257361e3",
+  "src/minisweagent/evidence/coverage.py": "58f571115c897096d8682faad5ab4841c8a50ff1ff83b44303f18743913d9d0d",
+  "src/minisweagent/evidence/progress.py": "f8a4cd13bcadf6e4c52322063f16b1879c5949ba5530b02b06548a204751061e",
+  "src/minisweagent/evidence/model.py": "f4193450b9bdba8c4018cd759812b3f00f9e0ef70c9994538f16322862d841ea",
+  "src/minisweagent/evidence/fit_first.py": "df9b4645ff3ed7ab0736f61ee524583c6e96b9a12a9e619777d48647456c0c0d",
+  "src/minisweagent/evidence/replay.py": "4a078573fba44febe6d2232b30e3e5da58cf7da7aa80ee2c38ee0da5e6661669",
+  "src/minisweagent/evidence/__init__.py": "a52cc2cfbbaf03d219b384b9d856e0b2fa8d9fbb1bc89553809b53c3e5da27f3",
+  "src/minisweagent/evidence/provider.py": "cf9c0df5897d081b412bfdc7d4a9663f91a08def44bd5215922064ba6c33453b",
+  "src/minisweagent/evidence/core.py": "3cae568decdf37baa5d519954625233181d9e39e65980a85a3585495189c851e",
+  "src/minisweagent/evidence/research.py": "9ece4c1f1fac5bf981aa635d85aab9f95425b05b5f13ef874c4a0e4b09b7cdf2",
+  "src/minisweagent/environments/qemu.py": "4fba609c196bc574a569d94e51ff8ab39c5e4aec8de5b8b033f5c98358862a06",
+  "src/minisweagent/run/evidence_vm_tokens.py": "1a720664b9c933fbeb5bd16e5f79e7683e7a60f4da18d98cee2b1f82e78c4a56",
+  "scripts/evidence/run_research_campaign.py": "5ece39c7ded7fc0f1bd114d1bf9b43e09aca6f7134fa421d93a945537610dc25",
+  "scripts/evidence/research_cohort.py": "31a132fced15fbb1b19465b9a2565d9174acd2bff1468e05ee36aa4b9905912b",
+  "scripts/evidence/research_report.py": "de55edc3bf35ce87380b378093451f4d3b443fb902356ee1032fcdbe846a990b",
+  "scripts/evidence/run_dev_pilot.py": "2b233361bdbeae7c987ed40843ef99e3d85b3a1a69d94b58cec68507e7fe2f89",
+  "scripts/evidence/research_time_policy.py": "488bd4b19dd25bfc3d9bcfdb9c6098d22d79c4e45a140c04be637897e2bd0880"
+}

@@ -1,0 +1,343 @@
+{
+  "tasks": [
+    "pvlib__pvlib-python-1707",
+    "pydicom__pydicom-901",
+    "pylint-dev__astroid-1333",
+    "pyvista__pyvista-4315",
+    "sqlfluff__sqlfluff-1763",
+    "pvlib__pvlib-python-1154",
+    "pydicom__pydicom-1413",
+    "pylint-dev__astroid-1268",
+    "sqlfluff__sqlfluff-1625",
+    "pvlib__pvlib-python-1072"
+  ],
+  "summary": {
+    "evidence_v1": {
+      "n": 10,
+      "resolved": 5,
+      "submitted": 7,
+      "valid_patch": 6,
+      "input_tokens": 951727,
+      "output_tokens": 26853,
+      "total_tokens": 978580,
+      "http_requests": 163,
+      "window_abort": 0,
+      "cumulative_abort": 3,
+      "overflow_requests": 25,
+      "wall_seconds": 5944.195248365402,
+      "repeated_operations": 1,
+      "final_attempt_unknown_reserved": 0,
+      "resolved_rate": 0.5,
+      "mean_tokens": 97858.0,
+      "median_tokens": 89275.5,
+      "mean_requests": 16.3,
+      "mean_recorded_wall_minutes": 9.906992080609003,
+      "tokens_per_success_including_failures": 195716.0,
+      "exit_counts": {
+        "Submitted": 7,
+        "ContextBudgetError": 3
+      },
+      "overflow_tasks": [
+        "pylint-dev__astroid-1333",
+        "sqlfluff__sqlfluff-1763",
+        "pydicom__pydicom-1413"
+      ],
+      "recovery_hint_requests": 1,
+      "total_attempts": 10
+    },
+    "without_coverage": {
+      "n": 10,
+      "resolved": 3,
+      "submitted": 6,
+      "valid_patch": 6,
+      "input_tokens": 911242,
+      "output_tokens": 27009,
+      "total_tokens": 938251,
+      "http_requests": 155,
+      "window_abort": 0,
+      "cumulative_abort": 4,
+      "overflow_requests": 19,
+      "wall_seconds": 5873.176746368408,
+      "repeated_operations": 2,
+      "final_attempt_unknown_reserved": 0,
+      "resolved_rate": 0.3,
+      "mean_tokens": 93825.1,
+      "median_tokens": 51983.5,
+      "mean_requests": 15.5,
+      "mean_recorded_wall_minutes": 9.788627910614014,
+      "tokens_per_success_including_failures": 312750.3333333333,
+      "exit_counts": {
+        "Submitted": 6,
+        "ContextBudgetError": 4
+      },
+      "overflow_tasks": [
+        "pylint-dev__astroid-1333",
+        "pydicom__pydicom-1413"
+      ],
+      "recovery_hint_requests": 2,
+      "total_attempts": 10
+    },
+    "without_state": {
+      "n": 10,
+      "resolved": 4,
+      "submitted": 7,
+      "valid_patch": 6,
+      "input_tokens": 915933,
+      "output_tokens": 31917,
+      "total_tokens": 947850,
+      "http_requests": 152,
+      "window_abort": 0,
+      "cumulative_abort": 3,
+      "overflow_requests": 9,
+      "wall_seconds": 6095.277201890945,
+      "repeated_operations": 0,
+      "final_attempt_unknown_reserved": 0,
+      "resolved_rate": 0.4,
+      "mean_tokens": 94785.0,
+      "median_tokens": 66030.5,
+      "mean_requests": 15.2,
+      "mean_recorded_wall_minutes": 10.158795336484909,
+      "tokens_per_success_including_failures": 236962.5,
+      "exit_counts": {
+        "Submitted": 7,
+        "ContextBudgetError": 3
+      },
+      "overflow_tasks": [
+        "pylint-dev__astroid-1333",
+        "pydicom__pydicom-1413"
+      ],
+      "recovery_hint_requests": 1,
+      "total_attempts": 10
+    },
+    "without_recovery": {
+      "n": 10,
+      "resolved": 3,
+      "submitted": 6,
+      "valid_patch": 5,
+      "input_tokens": 1083862,
+      "output_tokens": 24792,
+      "total_tokens": 1108654,
+      "http_requests": 170,
+      "window_abort": 0,
+      "cumulative_abort": 4,
+      "overflow_requests": 17,
+      "wall_seconds": 5804.315687417984,
+      "repeated_operations": 10,
+      "final_attempt_unknown_reserved": 0,
+      "resolved_rate": 0.3,
+      "mean_tokens": 110865.4,
+      "median_tokens": 122206.5,
+      "mean_requests": 17.0,
+      "mean_recorded_wall_minutes": 9.673859479029973,
+      "tokens_per_success_including_failures": 369551.3333333333,
+      "exit_counts": {
+        "ContextBudgetError": 4,
+        "Submitted": 6
+      },
+      "overflow_tasks": [
+        "pylint-dev__astroid-1333",
+        "sqlfluff__sqlfluff-1763"
+      ],
+      "recovery_hint_requests": 0,
+      "total_attempts": 10
+    }
+  },
+  "module_definitions": {
+    "without_coverage": "Replace coverage-aware repository collection with legacy repository extraction on overflow",
+    "without_state": "Replace revision-aware operation-state candidates with legacy runtime/history candidates on overflow; ledger remains enabled",
+    "without_recovery": "Disable conditional next-action recovery hints in the progress ledger"
+  },
+  "outcome_differences_and_module_activation": [
+    {
+      "task": "pvlib__pvlib-python-1707",
+      "variant": "without_coverage",
+      "full_solved": true,
+      "variant_solved": false,
+      "full_overflow_requests": 0,
+      "variant_overflow_requests": 0,
+      "full_recovery_hint_requests": 0,
+      "variant_recovery_hint_requests": 0,
+      "module_branch_not_observed_in_either_trajectory": true,
+      "full_fingerprints": [
+        "vllm-0.32.0-tp8-dp4-ep-143f5f36"
+      ],
+      "variant_fingerprints": [
+        "vllm-0.32.0-tp8-dp2-ep-8139e5fa"
+      ]
+    },
+    {
+      "task": "pvlib__pvlib-python-1707",
+      "variant": "without_recovery",
+      "full_solved": true,
+      "variant_solved": false,
+      "full_overflow_requests": 0,
+      "variant_overflow_requests": 0,
+      "full_recovery_hint_requests": 0,
+      "variant_recovery_hint_requests": 0,
+      "module_branch_not_observed_in_either_trajectory": true,
+      "full_fingerprints": [
+        "vllm-0.32.0-tp8-dp4-ep-143f5f36"
+      ],
+      "variant_fingerprints": [
+        "vllm-0.32.0-tp8-dp2-ep-8139e5fa"
+      ]
+    },
+    {
+      "task": "pylint-dev__astroid-1268",
+      "variant": "without_coverage",
+      "full_solved": true,
+      "variant_solved": false,
+      "full_overflow_requests": 0,
+      "variant_overflow_requests": 0,
+      "full_recovery_hint_requests": 0,
+      "variant_recovery_hint_requests": 0,
+      "module_branch_not_observed_in_either_trajectory": true,
+      "full_fingerprints": [
+        "vllm-0.32.0-tp8-dp4-ep-143f5f36"
+      ],
+      "variant_fingerprints": [
+        "vllm-0.32.0-tp8-dp2-ep-8139e5fa"
+      ]
+    },
+    {
+      "task": "pylint-dev__astroid-1268",
+      "variant": "without_state",
+      "full_solved": true,
+      "variant_solved": false,
+      "full_overflow_requests": 0,
+      "variant_overflow_requests": 0,
+      "full_recovery_hint_requests": 0,
+      "variant_recovery_hint_requests": 0,
+      "module_branch_not_observed_in_either_trajectory": true,
+      "full_fingerprints": [
+        "vllm-0.32.0-tp8-dp4-ep-143f5f36"
+      ],
+      "variant_fingerprints": [
+        "vllm-0.32.0-tp8-dp2-ep-8139e5fa"
+      ]
+    },
+    {
+      "task": "pylint-dev__astroid-1268",
+      "variant": "without_recovery",
+      "full_solved": true,
+      "variant_solved": false,
+      "full_overflow_requests": 0,
+      "variant_overflow_requests": 0,
+      "full_recovery_hint_requests": 0,
+      "variant_recovery_hint_requests": 0,
+      "module_branch_not_observed_in_either_trajectory": true,
+      "full_fingerprints": [
+        "vllm-0.32.0-tp8-dp4-ep-143f5f36"
+      ],
+      "variant_fingerprints": [
+        "vllm-0.32.0-tp8-dp2-ep-8139e5fa"
+      ]
+    }
+  ],
+  "sensitivity_excluding_engineering_exposed_pvlib1707": {
+    "evidence_v1": {
+      "n": 9,
+      "resolved": 4,
+      "submitted": 6,
+      "valid_patch": 5,
+      "input_tokens": 846126,
+      "output_tokens": 23653,
+      "total_tokens": 869779,
+      "http_requests": 146,
+      "window_abort": 0,
+      "cumulative_abort": 3,
+      "overflow_requests": 25,
+      "wall_seconds": 5333.885363578796,
+      "repeated_operations": 1,
+      "final_attempt_unknown_reserved": 0,
+      "resolved_rate": 0.4444444444444444,
+      "mean_tokens": 96642.11111111111,
+      "median_tokens": 69750,
+      "mean_requests": 16.22222222222222,
+      "mean_recorded_wall_minutes": 9.877565488108882,
+      "tokens_per_success_including_failures": 217444.75,
+      "exit_counts": {
+        "Submitted": 6,
+        "ContextBudgetError": 3
+      }
+    },
+    "without_coverage": {
+      "n": 9,
+      "resolved": 3,
+      "submitted": 5,
+      "valid_patch": 5,
+      "input_tokens": 857549,
+      "output_tokens": 25206,
+      "total_tokens": 882755,
+      "http_requests": 145,
+      "window_abort": 0,
+      "cumulative_abort": 4,
+      "overflow_requests": 19,
+      "wall_seconds": 5535.189080476761,
+      "repeated_operations": 2,
+      "final_attempt_unknown_reserved": 0,
+      "resolved_rate": 0.3333333333333333,
+      "mean_tokens": 98083.88888888889,
+      "median_tokens": 48471,
+      "mean_requests": 16.11111111111111,
+      "mean_recorded_wall_minutes": 10.25035014903104,
+      "tokens_per_success_including_failures": 294251.6666666667,
+      "exit_counts": {
+        "Submitted": 5,
+        "ContextBudgetError": 4
+      }
+    },
+    "without_state": {
+      "n": 9,
+      "resolved": 3,
+      "submitted": 6,
+      "valid_patch": 5,
+      "input_tokens": 836120,
+      "output_tokens": 27829,
+      "total_tokens": 863949,
+      "http_requests": 141,
+      "window_abort": 0,
+      "cumulative_abort": 3,
+      "overflow_requests": 9,
+      "wall_seconds": 5558.535704612732,
+      "repeated_operations": 0,
+      "final_attempt_unknown_reserved": 0,
+      "resolved_rate": 0.3333333333333333,
+      "mean_tokens": 95994.33333333333,
+      "median_tokens": 48160,
+      "mean_requests": 15.666666666666666,
+      "mean_recorded_wall_minutes": 10.293584638171726,
+      "tokens_per_success_including_failures": 287983.0,
+      "exit_counts": {
+        "Submitted": 6,
+        "ContextBudgetError": 3
+      }
+    },
+    "without_recovery": {
+      "n": 9,
+      "resolved": 3,
+      "submitted": 6,
+      "valid_patch": 5,
+      "input_tokens": 890352,
+      "output_tokens": 22538,
+      "total_tokens": 912890,
+      "http_requests": 145,
+      "window_abort": 0,
+      "cumulative_abort": 3,
+      "overflow_requests": 17,
+      "wall_seconds": 5272.711562633514,
+      "repeated_operations": 1,
+      "final_attempt_unknown_reserved": 0,
+      "resolved_rate": 0.3333333333333333,
+      "mean_tokens": 101432.22222222222,
+      "median_tokens": 69194,
+      "mean_requests": 16.11111111111111,
+      "mean_recorded_wall_minutes": 9.764280671543544,
+      "tokens_per_success_including_failures": 304296.6666666667,
+      "exit_counts": {
+        "Submitted": 6,
+        "ContextBudgetError": 3
+      }
+    }
+  }
+}
